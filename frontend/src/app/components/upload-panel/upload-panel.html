@@ -1,0 +1,57 @@
+<div class="pick">
+  <button type="button" class="dataset" (click)="openDataset.emit()">
+    {{ kind() === 'drone' ? t('up.choose.gap') : t('up.choose.leaf') }}
+    <small>
+      @if (datasetSource() === 'dataset') { {{ t('up.photos', { n: datasetCount() }) }} } @else if (datasetSource() === 'demo') { {{ t('up.demo') }} } @else { {{ t('up.empty') }} }
+    </small>
+  </button>
+  <span class="or">{{ t('up.or') }}</span>
+</div>
+
+<label class="drop" [class.over]="over()" (dragover)="$event.preventDefault(); over.set(true)" (dragleave)="over.set(false)"
+       (drop)="drop($event)">
+  <input type="file" accept="image/*" multiple (change)="pick($event)" />
+  <svg viewBox="0 0 48 48" aria-hidden="true">
+    <rect x="3" y="9" width="42" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M9 33l9-10 7 7 5-5 9 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="33" cy="18" r="3" fill="currentColor"/>
+  </svg>
+  @if (kind() === 'drone') {
+    <strong>{{ t('up.drop.drone') }}</strong>
+    <span>{{ t('up.drop.drone.sub', { n: max() }) }}</span>
+  } @else {
+    <strong>{{ t('up.drop.leaf') }}</strong>
+    <span>{{ t('up.drop.leaf.sub', { n: max() }) }}</span>
+  }
+</label>
+
+@if (items().length) {
+  <ul class="list">
+    @for (it of items(); track it.id; let i = $index) {
+      <li>
+        <img [src]="it.url" [alt]="it.file.name" />
+        <div class="info">
+          <span class="name" [title]="it.file.name">{{ it.file.name }}</span>
+          @if (kind() === 'drone') {
+            @if (it.boundary) {
+              <span class="tag ok">{{ t('tag.marked', { n: it.boundary.length }) }}</span>
+            } @else {
+              <span class="tag">{{ t('tag.whole') }}</span>
+            }
+          } @else {
+            <span class="tag">{{ t('tag.leaf') }}</span>
+          }
+        </div>
+        @if (kind() === 'drone') {
+          <button type="button" class="ghost" (click)="editBoundary.emit(it.id)">
+            {{ it.boundary ? t('btn.edit') : t('btn.mark') }}
+          </button>
+        }
+        <button type="button" class="x" (click)="removed.emit(it.id)" [attr.aria-label]="t('btn.remove', { name: it.file.name })">&times;</button>
+      </li>
+    }
+  </ul>
+  @if (kind() === 'drone') {
+  <p class="hint">{{ t('up.hint') }}</p>
+  }
+}

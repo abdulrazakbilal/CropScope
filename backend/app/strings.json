@@ -1,0 +1,1402 @@
+{
+"app.status.ok": {
+"en": "Analysis server ready",
+"te": "విశ్లేషణ సర్వర్ సిద్ధంగా ఉంది",
+"hi": "विश्लेषण सर्वर तैयार है"
+},
+"app.status.down": {
+"en": "Server not reachable",
+"te": "సర్వర్ అందుబాటులో లేదు",
+"hi": "सर्वर से संपर्क नहीं हो पा रहा"
+},
+"app.status.check": {
+"en": "Checking server",
+"te": "సర్వర్ చూస్తున్నాం",
+"hi": "सर्वर जाँचा जा रहा है"
+},
+"app.lang": {
+"en": "Language",
+"te": "భాష",
+"hi": "भाषा"
+},
+"hero.eyebrow": {
+"en": "Drone image analysis",
+"te": "డ్రోన్ ఫోటో విశ్లేషణ",
+"hi": "ड्रोन फोटो विश्लेषण"
+},
+"hero.t1": {
+"en": "Find the bare patches.",
+"te": "ఖాళీ ప్రదేశాలను కనుగొనండి.",
+"hi": "खाली जगह खोजें।"
+},
+"hero.t2": {
+"en": "Read the health",
+"te": "ఉన్న పంట ఆరోగ్యాన్ని",
+"hi": "बची हुई फसल की सेहत"
+},
+"hero.t3": {
+"en": "of what survived.",
+"te": "తెలుసుకోండి.",
+"hi": "जानें।"
+},
+"hero.lead": {
+"en": "Pick drone photos from the dataset (or upload your own) to get a map of where to replant and a VARI health map of the surviving plants. Add leaf close-ups of growing plants to check for disease. Everything comes in a one-click PDF report.",
+"te": "డ్రోన్ ఫోటోలను ఎంచుకోండి (లేదా మీ సొంత ఫోటోలు పెట్టండి). ఎక్కడ మళ్లీ నాటాలో చూపే పటం, మిగిలిన పంట ఆరోగ్య పటం వస్తాయి. ఎదుగుతున్న మొక్కల ఆకుల ఫోటోలు పెడితే తెగులు కూడా చెబుతుంది. అన్నీ ఒక్క క్లిక్‌తో PDF నివేదికగా వస్తాయి.",
+"hi": "ड्रोन फोटो चुनें (या अपनी फोटो डालें)। कहाँ दोबारा बुवाई करनी है इसका नक्शा और बची फसल की सेहत का नक्शा मिलेगा। बढ़ते पौधों के पत्तों की फोटो डालें तो रोग भी बताएगा। सब कुछ एक क्लिक में PDF रिपोर्ट में मिलता है।"
+},
+"step1.title": {
+"en": "Add drone photos",
+"te": "డ్రోన్ ఫోటోలు పెట్టండి",
+"hi": "ड्रोन फोटो जोड़ें"
+},
+"step2.title": {
+"en": "Add leaf close-ups",
+"te": "ఆకుల దగ్గరి ఫోటోలు పెట్టండి",
+"hi": "पत्तों की नज़दीकी फोटो जोड़ें"
+},
+"step2.opt": {
+"en": "(optional, for disease check on growing plants)",
+"te": "(ఇష్టమైతే, ఎదుగుతున్న మొక్కల తెగులు చూడటానికి)",
+"hi": "(वैकल्पिक, बढ़ते पौधों के रोग की जाँच के लिए)"
+},
+"step3.title": {
+"en": "Analyse",
+"te": "విశ్లేషించండి",
+"hi": "विश्लेषण करें"
+},
+"leafwarn": {
+"en": "The leaf disease model is not loaded on the server, so leaf photos will be refused. It needs internet once (or run scripts/download_leaf_model.py). The rest of the app works.",
+"te": "ఆకు తెగులు మోడల్ సర్వర్‌లో లోడ్ కాలేదు, అందుకే ఆకు ఫోటోలు తీసుకోదు. ఒక్కసారి ఇంటర్నెట్ కావాలి (లేదా scripts/download_leaf_model.py నడపండి). మిగతా యాప్ పనిచేస్తుంది.",
+"hi": "पत्ती रोग मॉडल सर्वर पर लोड नहीं हुआ, इसलिए पत्ती की फोटो नहीं ली जाएगी। एक बार इंटरनेट चाहिए (या scripts/download_leaf_model.py चलाएँ)। बाकी ऐप चलता है।"
+},
+"run.name": {
+"en": "Field name",
+"te": "పొలం పేరు",
+"hi": "खेत का नाम"
+},
+"run.optional": {
+"en": "(optional)",
+"te": "(ఇష్టమైతే)",
+"hi": "(वैकल्पिक)"
+},
+"run.placeholder": {
+"en": "e.g. North plot, groundnut",
+"te": "ఉదా: ఉత్తర పొలం, వేరుశనగ",
+"hi": "जैसे: उत्तर का खेत, मूंगफली"
+},
+"run.go": {
+"en": "Analyse and build report",
+"te": "విశ్లేషించి నివేదిక తయారు చేయండి",
+"hi": "विश्लेषण करें और रिपोर्ट बनाएँ"
+},
+"run.busy": {
+"en": "Analysing, please wait",
+"te": "విశ్లేషిస్తున్నాం, దయచేసి ఆగండి",
+"hi": "विश्लेषण हो रहा है, कृपया प्रतीक्षा करें"
+},
+"run.reset": {
+"en": "Start over",
+"te": "మళ్లీ మొదలుపెట్టండి",
+"hi": "फिर से शुरू करें"
+},
+"run.wait": {
+"en": "Each image takes a few seconds on a laptop.",
+"te": "ల్యాప్‌టాప్‌లో ఒక్కో ఫోటోకు కొన్ని సెకన్లు పడుతుంది.",
+"hi": "लैपटॉप पर हर फोटो में कुछ सेकंड लगते हैं।"
+},
+"footer": {
+"en": "CropScope · AI-driven drone image analysis for early crop gap detection and crop health monitoring · GPREC Kurnool",
+"te": "CropScope · పంటలో ఖాళీలు, పంట ఆరోగ్యాన్ని డ్రోన్ ఫోటోలతో AI ద్వారా గుర్తించే వ్యవస్థ · GPREC కర్నూలు",
+"hi": "CropScope · ड्रोन फोटो से फसल में खाली जगह और फसल की सेहत पहचानने वाला AI सिस्टम · GPREC कर्नूल"
+},
+"err.dup": {
+"en": "Those photos are already added.",
+"te": "ఆ ఫోటోలు ఇప్పటికే చేర్చారు.",
+"hi": "वे फोटो पहले ही जोड़ी जा चुकी हैं।"
+},
+"err.dataset": {
+"en": "Could not load a photo from the dataset.",
+"te": "డేటాసెట్ నుండి ఫోటో తీసుకోలేకపోయాం.",
+"hi": "डेटासेट से फोटो नहीं ली जा सकी।"
+},
+"err.server": {
+"en": "Cannot reach the analysis server. Start the backend and try again.",
+"te": "విశ్లేషణ సర్వర్‌ను చేరలేకపోయాం. సర్వర్ (నల్ల విండో) తెరిచి ఉందో చూసి మళ్లీ ప్రయత్నించండి.",
+"hi": "विश्लेषण सर्वर तक नहीं पहुँच सके। सर्वर (काली विंडो) चालू है या नहीं देखें और फिर कोशिश करें।"
+},
+"err.max.drone": {
+"en": "Only {max} images fit in one report; the first {room} were added.",
+"te": "ఒక నివేదికలో {max} ఫోటోలు మాత్రమే పడతాయి; మొదటి {room} చేర్చాం.",
+"hi": "एक रिपोर्ट में सिर्फ़ {max} फोटो आती हैं; पहली {room} जोड़ी गईं।"
+},
+"err.max.leaf": {
+"en": "Only {max} leaf photos fit in one report; the first {room} were added.",
+"te": "ఒక నివేదికలో {max} ఆకు ఫోటోలు మాత్రమే పడతాయి; మొదటి {room} చేర్చాం.",
+"hi": "एक रिपोर्ट में सिर्फ़ {max} पत्ती की फोटो आती हैं; पहली {room} जोड़ी गईं।"
+},
+"err.generic": {
+"en": "Something went wrong. Try again.",
+"te": "ఏదో తప్పు జరిగింది. మళ్లీ ప్రయత్నించండి.",
+"hi": "कुछ गड़बड़ हो गई। फिर कोशिश करें।"
+},
+"up.choose.gap": {
+"en": "Choose from the gap dataset",
+"te": "గ్యాప్ డేటాసెట్ నుండి ఎంచుకోండి",
+"hi": "गैप डेटासेट से चुनें"
+},
+"up.choose.leaf": {
+"en": "Choose from the leaf dataset",
+"te": "ఆకు డేటాసెట్ నుండి ఎంచుకోండి",
+"hi": "पत्ती डेटासेट से चुनें"
+},
+"up.photos": {
+"en": "{n} photos",
+"te": "{n} ఫోటోలు",
+"hi": "{n} फोटो"
+},
+"up.demo": {
+"en": "demo pictures",
+"te": "నమూనా ఫోటోలు",
+"hi": "नमूना फोटो"
+},
+"up.empty": {
+"en": "empty: see how to add",
+"te": "ఖాళీగా ఉంది: ఎలా చేర్చాలో చూడండి",
+"hi": "खाली: जोड़ने का तरीका देखें"
+},
+"up.or": {
+"en": "or add your own photos below",
+"te": "లేదా మీ సొంత ఫోటోలు కింద పెట్టండి",
+"hi": "या अपनी फोटो नीचे जोड़ें"
+},
+"up.drop.drone": {
+"en": "Drop drone photos here, or click to choose",
+"te": "డ్రోన్ ఫోటోలను ఇక్కడ వదలండి, లేదా క్లిక్ చేసి ఎంచుకోండి",
+"hi": "ड्रोन फोटो यहाँ छोड़ें, या क्लिक करके चुनें"
+},
+"up.drop.drone.sub": {
+"en": "JPG or PNG, up to {n} images. Top-down photos work best.",
+"te": "JPG లేదా PNG, గరిష్టంగా {n} ఫోటోలు. పైనుండి నేరుగా తీసిన ఫోటోలు బాగుంటాయి.",
+"hi": "JPG या PNG, अधिकतम {n} फोटो। ऊपर से सीधी ली गई फोटो सबसे अच्छी रहती हैं।"
+},
+"up.drop.leaf": {
+"en": "Drop leaf close-ups here, or click to choose",
+"te": "ఆకు దగ్గరి ఫోటోలను ఇక్కడ వదలండి, లేదా క్లిక్ చేసి ఎంచుకోండి",
+"hi": "पत्ती की नज़दीकी फोटो यहाँ छोड़ें, या क्लिक करके चुनें"
+},
+"up.drop.leaf.sub": {
+"en": "Up to {n} photos. One leaf per photo, in daylight, against a plain background.",
+"te": "గరిష్టంగా {n} ఫోటోలు. ఒక ఫోటోలో ఒక ఆకు, పగటి వెలుతురులో, సాదా నేపథ్యంతో.",
+"hi": "अधिकतम {n} फोटो। एक फोटो में एक पत्ता, दिन की रोशनी में, सादे पीछे के रंग के साथ।"
+},
+"tag.marked": {
+"en": "Field marked ({n} corners)",
+"te": "పొలం గుర్తించారు ({n} మూలలు)",
+"hi": "खेत चिह्नित ({n} कोने)"
+},
+"tag.whole": {
+"en": "Whole image",
+"te": "మొత్తం ఫోటో",
+"hi": "पूरी फोटो"
+},
+"tag.leaf": {
+"en": "Leaf photo",
+"te": "ఆకు ఫోటో",
+"hi": "पत्ती की फोटो"
+},
+"btn.edit": {
+"en": "Edit field",
+"te": "పొలం మార్చండి",
+"hi": "खेत बदलें"
+},
+"btn.mark": {
+"en": "Mark field",
+"te": "పొలం గుర్తించండి",
+"hi": "खेत चिह्नित करें"
+},
+"btn.remove": {
+"en": "Remove {name}",
+"te": "{name} తొలగించండి",
+"hi": "{name} हटाएँ"
+},
+"up.hint": {
+"en": "Tip: if the photo shows roads, bunds or neighbouring plots, press Mark field and click around the planted area so they are ignored.",
+"te": "సూచన: ఫోటోలో రోడ్లు, గట్లు లేదా పక్క పొలాలు కనిపిస్తే, 'పొలం గుర్తించండి' నొక్కి, పంట ఉన్న ప్రాంతం చుట్టూ క్లిక్ చేయండి. అప్పుడు అవి లెక్కలోకి రావు.",
+"hi": "सुझाव: अगर फोटो में सड़क, मेड़ या पड़ोसी खेत दिखें, तो 'खेत चिह्नित करें' दबाएँ और फसल वाले हिस्से के चारों ओर क्लिक करें, ताकि वे गिने न जाएँ।"
+},
+"bd.title": {
+"en": "Mark the field",
+"te": "పొలాన్ని గుర్తించండి",
+"hi": "खेत चिह्नित करें"
+},
+"bd.help": {
+"en": "Click the corners of the planted area, going around it once. Keep roads, bunds and other plots outside the shape.",
+"te": "పంట ఉన్న ప్రాంతం మూలలపై ఒకసారి చుట్టూ తిరుగుతూ క్లిక్ చేయండి. రోడ్లు, గట్లు, ఇతర పొలాలు ఆకారం బయట ఉండాలి.",
+"hi": "फसल वाले हिस्से के कोनों पर एक बार घूमते हुए क्लिक करें। सड़क, मेड़ और दूसरे खेत आकार के बाहर रहें।"
+},
+"bd.alt": {
+"en": "Drone photo. Click to mark field corners.",
+"te": "డ్రోన్ ఫోటో. పొలం మూలలను గుర్తించడానికి క్లిక్ చేయండి.",
+"hi": "ड्रोन फोटो। खेत के कोने चिह्नित करने के लिए क्लिक करें।"
+},
+"bd.corners": {
+"en": "{n} corners",
+"te": "{n} మూలలు",
+"hi": "{n} कोने"
+},
+"bd.need": {
+"en": "(need at least 3, or clear to use the whole image)",
+"te": "(కనీసం 3 కావాలి, లేదా మొత్తం ఫోటో వాడాలంటే తొలగించండి)",
+"hi": "(कम से कम 3 चाहिए, या पूरी फोटो के लिए साफ़ करें)"
+},
+"bd.undo": {
+"en": "Undo",
+"te": "వెనక్కి",
+"hi": "पीछे"
+},
+"bd.clear": {
+"en": "Clear",
+"te": "తొలగించు",
+"hi": "साफ़ करें"
+},
+"bd.cancel": {
+"en": "Cancel",
+"te": "రద్దు",
+"hi": "रद्द करें"
+},
+"bd.save": {
+"en": "Save field",
+"te": "పొలాన్ని భద్రపరచండి",
+"hi": "खेत सहेजें"
+},
+"pk.gap": {
+"en": "Gap dataset",
+"te": "గ్యాప్ డేటాసెట్",
+"hi": "गैप डेटासेट"
+},
+"pk.leaf": {
+"en": "Leaf dataset",
+"te": "ఆకు డేటాసెట్",
+"hi": "पत्ती डेटासेट"
+},
+"pk.ok": {
+"en": "Tick up to {room} photos, then press Add. {count} photos in {folder}.",
+"te": "{room} వరకు ఫోటోలను టిక్ చేసి, 'చేర్చండి' నొక్కండి. {folder} లో {count} ఫోటోలు ఉన్నాయి.",
+"hi": "{room} तक फोटो पर टिक करें, फिर 'जोड़ें' दबाएँ। {folder} में {count} फोटो हैं।"
+},
+"pk.demo": {
+"en": "Your 307 gap images are not in the project yet, so these demo pictures are shown. Copy the images into {folder} (or run scripts\\import_gap_dataset.py) to see the real dataset here.",
+"te": "మీ 307 గ్యాప్ ఫోటోలు ఇంకా ప్రాజెక్ట్‌లో లేవు, అందుకే నమూనా ఫోటోలు చూపిస్తున్నాం. అసలు డేటాసెట్ ఇక్కడ చూడాలంటే ఫోటోలను {folder} లోకి కాపీ చేయండి (లేదా scripts\\import_gap_dataset.py నడపండి).",
+"hi": "आपकी 307 गैप फोटो अभी प्रोजेक्ट में नहीं हैं, इसलिए नमूना फोटो दिख रही हैं। असली डेटासेट यहाँ देखने के लिए फोटो को {folder} में कॉपी करें (या scripts\\import_gap_dataset.py चलाएँ)।"
+},
+"pk.empty": {
+"en": "Nothing found in {folder}.",
+"te": "{folder} లో ఏమీ కనబడలేదు.",
+"hi": "{folder} में कुछ नहीं मिला।"
+},
+"pk.split": {
+"en": "Split",
+"te": "విభాగం",
+"hi": "विभाजन"
+},
+"pk.class": {
+"en": "Class",
+"te": "రకం",
+"hi": "प्रकार"
+},
+"pk.all": {
+"en": "All ({n})",
+"te": "అన్నీ ({n})",
+"hi": "सभी ({n})"
+},
+"pk.none": {
+"en": "No photos to show.",
+"te": "చూపించడానికి ఫోటోలు లేవు.",
+"hi": "दिखाने के लिए कोई फोटो नहीं।"
+},
+"pk.selected": {
+"en": "{n} selected",
+"te": "{n} ఎంచుకున్నారు",
+"hi": "{n} चुनी गईं"
+},
+"pk.cancel": {
+"en": "Cancel",
+"te": "రద్దు",
+"hi": "रद्द करें"
+},
+"pk.add": {
+"en": "Add {n} photo(s)",
+"te": "{n} ఫోటో(లు) చేర్చండి",
+"hi": "{n} फोटो जोड़ें"
+},
+"pk.aria": {
+"en": "Choose from the {name}",
+"te": "{name} నుండి ఎంచుకోండి",
+"hi": "{name} से चुनें"
+},
+"res.title": {
+"en": "Results",
+"te": "ఫలితాలు",
+"hi": "नतीजे"
+},
+"res.unnamed": {
+"en": "Unnamed field",
+"te": "పేరు లేని పొలం",
+"hi": "बिना नाम का खेत"
+},
+"res.pdf": {
+"en": "Download PDF report",
+"te": "PDF నివేదిక డౌన్‌లోడ్ చేయండి",
+"hi": "PDF रिपोर्ट डाउनलोड करें"
+},
+"res.gapmap": {
+"en": "Gap map",
+"te": "ఖాళీల పటం",
+"hi": "खाली जगह का नक्शा"
+},
+"res.healthmap": {
+"en": "Health map",
+"te": "ఆరోగ్య పటం",
+"hi": "सेहत का नक्शा"
+},
+"res.original": {
+"en": "Original",
+"te": "అసలు ఫోటో",
+"hi": "असली फोटो"
+},
+"res.map": {
+"en": "Map",
+"te": "పటం",
+"hi": "नक्शा"
+},
+"res.compare": {
+"en": "Compare original with map",
+"te": "అసలు ఫోటోను పటంతో పోల్చండి",
+"hi": "असली फोटो की नक्शे से तुलना करें"
+},
+"res.alt.orig": {
+"en": "Original drone photo",
+"te": "అసలు డ్రోన్ ఫోటో",
+"hi": "असली ड्रोन फोटो"
+},
+"res.alt.gaps": {
+"en": "Drone photo with bare patches shaded orange and numbered",
+"te": "ఖాళీ ప్రదేశాలను నారింజ రంగులో, నంబర్లతో చూపిన డ్రోన్ ఫోటో",
+"hi": "खाली जगह को नारंगी रंग और नंबर से दिखाती ड्रोन फोटो"
+},
+"res.alt.health": {
+"en": "Drone photo with VARI health colours",
+"te": "VARI ఆరోగ్య రంగులతో డ్రోన్ ఫోటో",
+"hi": "VARI सेहत के रंगों वाली ड्रोन फोटो"
+},
+"res.dying": {
+"en": "dying",
+"te": "ఎండిపోతున్నవి",
+"hi": "सूखती"
+},
+"res.healthy": {
+"en": "healthy",
+"te": "ఆరోగ్యంగా ఉన్నవి",
+"hi": "स्वस्थ"
+},
+"res.bare": {
+"en": "of the field is bare",
+"te": "పొలం ఖాళీగా ఉంది",
+"hi": "खेत खाली है"
+},
+"res.patches": {
+"en": "patch(es) to replant",
+"te": "చోట్ల మళ్లీ నాటాలి",
+"hi": "जगह दोबारा बोनी है"
+},
+"res.health": {
+"en": "Crop health: {grade}",
+"te": "పంట ఆరోగ్యం: {grade}",
+"hi": "फसल की सेहत: {grade}"
+},
+"res.score.aria": {
+"en": "Health score {n}",
+"te": "ఆరోగ్య స్కోరు {n}",
+"hi": "सेहत स्कोर {n}"
+},
+"res.share.aria": {
+"en": "Share of healthy, stressed and dying crop",
+"te": "ఆరోగ్యంగా, శ్రద్ధ అవసరమైన, ఎండుతున్న పంట వాటా",
+"hi": "स्वस्थ, ध्यान चाहिए और सूखती फसल का हिस्सा"
+},
+"res.key.healthy": {
+"en": "Healthy {n}%",
+"te": "ఆరోగ్యంగా {n}%",
+"hi": "स्वस्थ {n}%"
+},
+"res.key.stressed": {
+"en": "Needs attention {n}%",
+"te": "శ్రద్ధ అవసరం {n}%",
+"hi": "ध्यान चाहिए {n}%"
+},
+"res.key.dying": {
+"en": "Dying {n}%",
+"te": "ఎండుతున్నవి {n}%",
+"hi": "सूखती {n}%"
+},
+"res.simple": {
+"en": "In simple words",
+"te": "సులభంగా చెప్పాలంటే",
+"hi": "आसान शब्दों में"
+},
+"res.tabs": {
+"en": "Images",
+"te": "ఫోటోలు",
+"hi": "फोटो"
+},
+"tbl.gaps": {
+"en": "Gaps to replant",
+"te": "మళ్లీ నాటాల్సిన ఖాళీలు",
+"hi": "दोबारा बोने की खाली जगहें"
+},
+"tbl.zones": {
+"en": "Attention zones",
+"te": "శ్రద్ధ అవసరమైన ప్రాంతాలు",
+"hi": "ध्यान वाले इलाके"
+},
+"th.no": {
+"en": "No.",
+"te": "సం.",
+"hi": "क्र."
+},
+"th.where": {
+"en": "Where",
+"te": "ఎక్కడ",
+"hi": "कहाँ"
+},
+"th.pct_field": {
+"en": "% of field",
+"te": "పొలంలో %",
+"hi": "खेत का %"
+},
+"th.priority": {
+"en": "Priority",
+"te": "ప్రాధాన్యత",
+"hi": "प्राथमिकता"
+},
+"th.zone": {
+"en": "Zone",
+"te": "స్థితి",
+"hi": "स्थिति"
+},
+"th.pct_crop": {
+"en": "% of crop",
+"te": "పంటలో %",
+"hi": "फसल का %"
+},
+"none.gaps": {
+"en": "No bare patches of significant size were found.",
+"te": "చెప్పుకోదగ్గ ఖాళీ ప్రదేశాలు కనబడలేదు.",
+"hi": "कोई उल्लेखनीय खाली जगह नहीं मिली।"
+},
+"none.zones": {
+"en": "No stressed or dying zones found.",
+"te": "శ్రద్ధ అవసరమైన లేదా ఎండుతున్న ప్రాంతాలు కనబడలేదు.",
+"hi": "ध्यान वाले या सूखते इलाके नहीं मिले।"
+},
+"leaf.title": {
+"en": "Leaf diagnosis",
+"te": "ఆకు తెగులు పరీక్ష",
+"hi": "पत्ती रोग जाँच"
+},
+"badge.healthy": {
+"en": "Healthy",
+"te": "ఆరోగ్యంగా ఉంది",
+"hi": "स्वस्थ"
+},
+"badge.diseased": {
+"en": "Disease detected",
+"te": "తెగులు కనబడింది",
+"hi": "रोग मिला"
+},
+"badge.uncertain": {
+"en": "Uncertain",
+"te": "ఖచ్చితంగా తెలియదు",
+"hi": "पक्का नहीं"
+},
+"badge.invalid": {
+"en": "Retake photo",
+"te": "ఫోటో మళ్లీ తీయండి",
+"hi": "फोटो दोबारा लें"
+},
+"leaf.alt": {
+"en": "Leaf photo {name}",
+"te": "ఆకు ఫోటో {name}",
+"hi": "पत्ती की फोटो {name}"
+},
+"leaf.conf": {
+"en": "Confidence {n}%",
+"te": "నమ్మకం {n}%",
+"hi": "भरोसा {n}%"
+},
+"leaf.damage": {
+"en": "damaged leaf area about {n}% ({sev})",
+"te": "ఆకు దెబ్బతిన్న భాగం సుమారు {n}% ({sev})",
+"hi": "पत्ती का खराब हिस्सा लगभग {n}% ({sev})"
+},
+"leaf.also": {
+"en": "Also considered:",
+"te": "ఇవి కూడా కావచ్చు:",
+"hi": "ये भी हो सकते हैं:"
+},
+"leaf.todo": {
+"en": "What to do about {name}",
+"te": "{name} కు ఏం చేయాలి",
+"hi": "{name} के लिए क्या करें"
+},
+"leaf.treat": {
+"en": "Treatment",
+"te": "చికిత్స",
+"hi": "उपचार"
+},
+"leaf.prev": {
+"en": "Prevention",
+"te": "నివారణ",
+"hi": "रोकथाम"
+},
+"leaf.retake": {
+"en": "Retake: one leaf, close up, daylight, plain background.",
+"te": "మళ్లీ తీయండి: ఒక ఆకు, దగ్గరగా, పగటి వెలుతురులో, సాదా నేపథ్యంతో.",
+"hi": "दोबारा लें: एक पत्ता, नज़दीक से, दिन की रोशनी में, सादे पीछे के रंग के साथ।"
+},
+"note": {
+"en": "Health uses VARI = (G − R) / (G + R − B) on the surviving crop. It shows colour, not the cause: check flagged zones on foot. The gap model finds large bare patches only and was trained on synthetic images. Leaf diagnoses come from a ready-made model and are a guide, not a lab result: confirm before spraying.",
+"te": "ఆరోగ్యాన్ని మిగిలిన పంటపై VARI = (G − R) / (G + R − B) తో లెక్కిస్తాం. ఇది రంగును మాత్రమే చూపుతుంది, కారణాన్ని కాదు: గుర్తించిన ప్రాంతాలను పొలంలో నడిచి చూడండి. ఖాళీల మోడల్ పెద్ద ఖాళీలను మాత్రమే పట్టుకుంటుంది, కృత్రిమ ఫోటోలతో నేర్పించారు. ఆకు తెగులు ఫలితం ముందే తయారైన మోడల్ ఇచ్చే సూచన మాత్రమే, ల్యాబ్ ఫలితం కాదు: పిచికారీకి ముందు నిర్ధారించుకోండి.",
+"hi": "सेहत बची हुई फसल पर VARI = (G − R) / (G + R − B) से निकाली जाती है। यह सिर्फ़ रंग दिखाता है, कारण नहीं: चिह्नित इलाकों को खेत में जाकर देखें। खाली जगह वाला मॉडल सिर्फ़ बड़ी खाली जगहें पकड़ता है और कृत्रिम फोटो पर सिखाया गया है। पत्ती रोग का नतीजा पहले से बने मॉडल का सुझाव है, लैब रिपोर्ट नहीं: छिड़काव से पहले पक्का कर लें।"
+},
+"loc.top": {
+"en": "top",
+"te": "పైన",
+"hi": "ऊपर"
+},
+"loc.bottom": {
+"en": "bottom",
+"te": "కింద",
+"hi": "नीचे"
+},
+"loc.left": {
+"en": "left",
+"te": "ఎడమ వైపు",
+"hi": "बाएँ"
+},
+"loc.right": {
+"en": "right",
+"te": "కుడి వైపు",
+"hi": "दाएँ"
+},
+"loc.centre": {
+"en": "centre",
+"te": "మధ్యలో",
+"hi": "बीच में"
+},
+"loc.top-left": {
+"en": "top-left",
+"te": "పైన ఎడమ",
+"hi": "ऊपर बाएँ"
+},
+"loc.top-right": {
+"en": "top-right",
+"te": "పైన కుడి",
+"hi": "ऊपर दाएँ"
+},
+"loc.bottom-left": {
+"en": "bottom-left",
+"te": "కింద ఎడమ",
+"hi": "नीचे बाएँ"
+},
+"loc.bottom-right": {
+"en": "bottom-right",
+"te": "కింద కుడి",
+"hi": "नीचे दाएँ"
+},
+"prio.High": {
+"en": "High",
+"te": "ముందు",
+"hi": "पहले"
+},
+"prio.Medium": {
+"en": "Medium",
+"te": "తర్వాత",
+"hi": "बीच का"
+},
+"prio.Low": {
+"en": "Low",
+"te": "తక్కువ",
+"hi": "कम"
+},
+"cls.healthy": {
+"en": "Healthy",
+"te": "ఆరోగ్యంగా",
+"hi": "स्वस्थ"
+},
+"cls.stressed": {
+"en": "Needs attention",
+"te": "శ్రద్ధ అవసరం",
+"hi": "ध्यान चाहिए"
+},
+"cls.dying": {
+"en": "Dying",
+"te": "ఎండుతున్నవి",
+"hi": "सूखती"
+},
+"grade.Good": {
+"en": "Good",
+"te": "బాగుంది",
+"hi": "अच्छी"
+},
+"grade.Fair": {
+"en": "Fair",
+"te": "పర్వాలేదు",
+"hi": "ठीक-ठाक"
+},
+"grade.Poor": {
+"en": "Poor",
+"te": "బాగాలేదు",
+"hi": "कमज़ोर"
+},
+"sev.Low": {
+"en": "Low",
+"te": "తక్కువ",
+"hi": "कम"
+},
+"sev.Moderate": {
+"en": "Moderate",
+"te": "మధ్యస్థం",
+"hi": "मध्यम"
+},
+"sev.High": {
+"en": "High",
+"te": "ఎక్కువ",
+"hi": "ज़्यादा"
+},
+"crop.maize": {
+"en": "Maize",
+"te": "మొక్కజొన్న",
+"hi": "मक्का"
+},
+"crop.rice": {
+"en": "Rice",
+"te": "వరి",
+"hi": "धान"
+},
+"crop.wheat": {
+"en": "Wheat",
+"te": "గోధుమ",
+"hi": "गेहूं"
+},
+"crop.potato": {
+"en": "Potato",
+"te": "బంగాళాదుంప",
+"hi": "आलू"
+},
+"lt.healthy": {
+"en": "{crop} leaf looks healthy",
+"te": "{crop} ఆకు ఆరోగ్యంగా ఉంది",
+"hi": "{crop} का पत्ता स्वस्थ दिखता है"
+},
+"lt.invalid": {
+"en": "Not a clear leaf photo",
+"te": "ఆకు ఫోటో స్పష్టంగా లేదు",
+"hi": "पत्ती की फोटो साफ़ नहीं है"
+},
+"lt.uncertain": {
+"en": "Unsure (best guess: {name})",
+"te": "ఖచ్చితంగా తెలియదు (బహుశా: {name})",
+"hi": "पक्का नहीं (शायद: {name})"
+},
+"lt.top.healthy": {
+"en": "{crop} healthy",
+"te": "{crop} ఆరోగ్యంగా",
+"hi": "{crop} स्वस्थ"
+},
+"lt.top.invalid": {
+"en": "Not a leaf",
+"te": "ఆకు కాదు",
+"hi": "पत्ता नहीं"
+},
+"rp.header": {
+"en": "Crop gap and health report",
+"te": "పంట ఖాళీలు, ఆరోగ్య నివేదిక",
+"hi": "फसल खाली जगह और सेहत रिपोर्ट"
+},
+"rp.page": {
+"en": "Page {n}",
+"te": "పేజీ {n}",
+"hi": "पृष्ठ {n}"
+},
+"rp.summary": {
+"en": "Field analysis summary",
+"te": "పొలం విశ్లేషణ సారాంశం",
+"hi": "खेत विश्लेषण सारांश"
+},
+"rp.meta.field": {
+"en": "Field: {name}",
+"te": "పొలం: {name}",
+"hi": "खेत: {name}"
+},
+"rp.meta.imgs": {
+"en": "{n} drone image(s)",
+"te": "{n} డ్రోన్ ఫోటో(లు)",
+"hi": "{n} ड्रोन फोटो"
+},
+"rp.leafchecked": {
+"en": "Leaf photos checked: {n}.",
+"te": "పరీక్షించిన ఆకు ఫోటోలు: {n}.",
+"hi": "जाँची गई पत्ती की फोटो: {n}।"
+},
+"rp.leafsick": {
+"en": "Disease found in {k}: {names}.",
+"te": "{k} ఫోటోలలో తెగులు కనబడింది: {names}.",
+"hi": "{k} फोटो में रोग मिला: {names}।"
+},
+"rp.leafnone": {
+"en": "No disease was recognised with confidence.",
+"te": "నమ్మకంగా చెప్పగలిగే తెగులు ఏదీ కనబడలేదు.",
+"hi": "भरोसे के साथ कोई रोग नहीं पहचाना गया।"
+},
+"rp.image": {
+"en": "Image {i}: {name}",
+"te": "ఫోటో {i}: {name}",
+"hi": "फोटो {i}: {name}"
+},
+"rp.kpi.bare": {
+"en": "of field is bare",
+"te": "పొలం ఖాళీగా ఉంది",
+"hi": "खेत खाली है"
+},
+"rp.kpi.patches": {
+"en": "gap patches to replant",
+"te": "మళ్లీ నాటాల్సిన ఖాళీ చోట్లు",
+"hi": "दोबारा बोने की खाली जगहें"
+},
+"rp.kpi.score": {
+"en": "health score / 100 ({grade})",
+"te": "ఆరోగ్య స్కోరు / 100 ({grade})",
+"hi": "सेहत स्कोर / 100 ({grade})"
+},
+"rp.kpi.vari": {
+"en": "mean canopy VARI",
+"te": "సగటు ఆకుపచ్చ VARI",
+"hi": "औसत कैनोपी VARI"
+},
+"sum.gaps": {
+"en": "{pct}% of the field is bare, in {n} patch(es).",
+"te": "పొలంలో {pct}% ఖాళీగా ఉంది, {n} చోట్ల.",
+"hi": "खेत का {pct}% खाली है, {n} जगहों पर।"
+},
+"sum.first": {
+"en": "Replant patch {list} first.",
+"te": "ముందుగా {list} నంబర్ ఖాళీలో మళ్లీ నాటండి.",
+"hi": "पहले जगह {list} में दोबारा बुवाई करें।"
+},
+"sum.none": {
+"en": "No bare patches of significant size were found.",
+"te": "చెప్పుకోదగ్గ ఖాళీ ప్రదేశాలు కనబడలేదు.",
+"hi": "कोई उल्लेखनीय खाली जगह नहीं मिली।"
+},
+"sum.health": {
+"en": "Surviving crop health score {score}/100 ({grade}): {h}% healthy, {s}% needs attention, {d}% dying.",
+"te": "మిగిలిన పంట ఆరోగ్య స్కోరు {score}/100 ({grade}): {h}% ఆరోగ్యంగా, {s}% శ్రద్ధ అవసరం, {d}% ఎండుతున్నాయి.",
+"hi": "बची फसल का सेहत स्कोर {score}/100 ({grade}): {h}% स्वस्थ, {s}% को ध्यान चाहिए, {d}% सूख रही है।"
+},
+"rp.cap.gaps": {
+"en": "Gap map: orange = bare ground where replanting is needed; numbers match the table.",
+"te": "ఖాళీల పటం: నారింజ రంగు = మళ్లీ నాటాల్సిన ఖాళీ నేల; నంబర్లు పట్టికతో సరిపోతాయి.",
+"hi": "खाली जगह का नक्शा: नारंगी = दोबारा बोने वाली खाली ज़मीन; नंबर तालिका से मिलते हैं।"
+},
+"rp.cap.health": {
+"en": "Health map (VARI): red = dying, yellow = stressed, green = healthy. White outline = gaps.",
+"te": "ఆరోగ్య పటం (VARI): ఎరుపు = ఎండుతున్నవి, పసుపు = శ్రద్ధ అవసరం, ఆకుపచ్చ = ఆరోగ్యంగా. తెల్ల గీత = ఖాళీలు.",
+"hi": "सेहत का नक्शा (VARI): लाल = सूखती, पीला = ध्यान चाहिए, हरा = स्वस्थ। सफ़ेद रेखा = खाली जगह।"
+},
+"rp.scale": {
+"en": "Low VARI (-0.10)  <-  colour scale  ->  high VARI (0.35)",
+"te": "తక్కువ VARI (-0.10)  <-  రంగుల స్కేలు  ->  ఎక్కువ VARI (0.35)",
+"hi": "कम VARI (-0.10)  <-  रंग पैमाना  ->  ज़्यादा VARI (0.35)"
+},
+"rp.more.patches": {
+"en": "+ {n} smaller patches (all are in the web page)",
+"te": "+ {n} చిన్న ఖాళీలు (అన్నీ వెబ్ పేజీలో ఉన్నాయి)",
+"hi": "+ {n} छोटी खाली जगहें (सब वेब पेज में हैं)"
+},
+"rp.more.zones": {
+"en": "+ {n} smaller zones",
+"te": "+ {n} చిన్న ప్రాంతాలు",
+"hi": "+ {n} छोटे इलाके"
+},
+"rp.nopatch": {
+"en": "No significant bare patches",
+"te": "చెప్పుకోదగ్గ ఖాళీలు లేవు",
+"hi": "कोई उल्लेखनीय खाली जगह नहीं"
+},
+"rp.classes": {
+"en": "Crop health classes",
+"te": "పంట ఆరోగ్య వర్గాలు",
+"hi": "फसल सेहत की श्रेणियाँ"
+},
+"rp.col.class": {
+"en": "Class",
+"te": "వర్గం",
+"hi": "श्रेणी"
+},
+"rp.col.share": {
+"en": "Share of surviving crop",
+"te": "మిగిలిన పంటలో వాటా",
+"hi": "बची फसल में हिस्सा"
+},
+"rp.col.rule": {
+"en": "VARI rule",
+"te": "VARI నియమం",
+"hi": "VARI नियम"
+},
+"rp.rule.healthy": {
+"en": "canopy VARI >= {h}",
+"te": "ఆకుల VARI >= {h}",
+"hi": "कैनोपी VARI >= {h}"
+},
+"rp.rule.stressed": {
+"en": "{s} to {h}",
+"te": "{s} నుండి {h}",
+"hi": "{s} से {h}"
+},
+"rp.rule.dying": {
+"en": "< {s}",
+"te": "< {s}",
+"hi": "< {s}"
+},
+"rp.zones": {
+"en": "Attention zones (stressed or dying crop)",
+"te": "శ్రద్ధ అవసరమైన ప్రాంతాలు (ఒత్తిడిలో లేదా ఎండుతున్న పంట)",
+"hi": "ध्यान वाले इलाके (तनाव में या सूखती फसल)"
+},
+"rp.leaf.title": {
+"en": "Leaf diagnosis (later-stage plant health)",
+"te": "ఆకు తెగులు పరీక్ష (ఎదిగిన మొక్కల ఆరోగ్యం)",
+"hi": "पत्ती रोग जाँच (बढ़े हुए पौधों की सेहत)"
+},
+"rp.col.photo": {
+"en": "Photo",
+"te": "ఫోటో",
+"hi": "फोटो"
+},
+"rp.col.result": {
+"en": "Result",
+"te": "ఫలితం",
+"hi": "नतीजा"
+},
+"rp.col.todo": {
+"en": "What to do",
+"te": "ఏం చేయాలి",
+"hi": "क्या करें"
+},
+"rp.leaf.res": {
+"en": "{status}, confidence {n}%",
+"te": "{status}, నమ్మకం {n}%",
+"hi": "{status}, भरोसा {n}%"
+},
+"rp.leaf.damage": {
+"en": "Approx. damaged leaf area {n}% ({sev})",
+"te": "ఆకు దెబ్బతిన్న భాగం సుమారు {n}% ({sev})",
+"hi": "पत्ती का खराब हिस्सा लगभग {n}% ({sev})"
+},
+"rp.noaction": {
+"en": "No action needed. Keep scouting regularly.",
+"te": "ఏమీ చేయనవసరం లేదు. పొలాన్ని తరచూ గమనిస్తూ ఉండండి.",
+"hi": "कुछ करने की ज़रूरत नहीं। खेत की नियमित निगरानी करते रहें।"
+},
+"rp.retake": {
+"en": "Retake the photo: one leaf, close up, in daylight, against a plain background.",
+"te": "ఫోటో మళ్లీ తీయండి: ఒక ఆకు, దగ్గరగా, పగటి వెలుతురులో, సాదా నేపథ్యంతో.",
+"hi": "फोटो दोबारा लें: एक पत्ता, नज़दीक से, दिन की रोशनी में, सादे पीछे के रंग के साथ।"
+},
+"rp.method.title": {
+"en": "Method and limitations",
+"te": "పద్ధతి, పరిమితులు",
+"hi": "तरीका और सीमाएँ"
+},
+"rp.m1": {
+"en": "Gaps: a U-Net (ResNet34 encoder) trained on synthetic drone images marks bare ground; small specks are removed and each patch is measured against the field area. Only large patches are found, not 2 to 6 missing plants in a row.",
+"te": "ఖాళీలు: కృత్రిమ డ్రోన్ ఫోటోలతో నేర్పిన U-Net (ResNet34) మోడల్ ఖాళీ నేలను గుర్తిస్తుంది; చిన్న మచ్చలను తీసేసి, ప్రతి ఖాళీని పొలం విస్తీర్ణంతో పోల్చి కొలుస్తుంది. పెద్ద ఖాళీలు మాత్రమే దొరుకుతాయి, వరుసలో 2 నుండి 6 మొక్కలు లేకపోవడం దొరకదు.",
+"hi": "खाली जगह: कृत्रिम ड्रोन फोटो पर सिखाया गया U-Net (ResNet34) मॉडल खाली ज़मीन पहचानता है; छोटे धब्बे हटाकर हर खाली जगह को खेत के क्षेत्रफल से नापा जाता है। सिर्फ़ बड़ी खाली जगहें मिलती हैं, कतार में 2 से 6 पौधे गायब हों तो नहीं मिलते।"
+},
+"rp.m2": {
+"en": "Health: the surviving crop (field minus gaps) is split into a 32 px grid. VARI = (G - R) / (G + R - B) is computed per pixel; each cell's canopy VARI is the 75th percentile of its pixels, which ignores soil between rows. Cells are classed healthy (>= {h}), stressed ({s} to {h}) or dying (< {s}). The score is 100 x (healthy + 0.5 x stressed) / scored cells.",
+"te": "ఆరోగ్యం: మిగిలిన పంటను (పొలం మైనస్ ఖాళీలు) 32 px గడులుగా విభజిస్తాం. ప్రతి పిక్సెల్‌కు VARI = (G - R) / (G + R - B) లెక్కిస్తాం; ప్రతి గడిలో 75వ పర్సంటైల్ విలువను తీసుకుంటాం, దానివల్ల వరుసల మధ్య మట్టి లెక్కలోకి రాదు. గడులను ఆరోగ్యంగా (>= {h}), శ్రద్ధ అవసరం ({s} నుండి {h}), ఎండుతున్నవి (< {s}) అని విభజిస్తాం. స్కోరు = 100 x (ఆరోగ్యంగా + 0.5 x శ్రద్ధ అవసరం) / లెక్కించిన గడులు.",
+"hi": "सेहत: बची हुई फसल (खेत घटा खाली जगह) को 32 px के खानों में बाँटा जाता है। हर पिक्सल पर VARI = (G - R) / (G + R - B) निकाला जाता है; हर खाने की कैनोपी VARI उसके पिक्सलों का 75वाँ पर्सेंटाइल है, जिससे कतारों के बीच की मिट्टी गिनती में नहीं आती। खाने स्वस्थ (>= {h}), ध्यान चाहिए ({s} से {h}) या सूखते (< {s}) में बाँटे जाते हैं। स्कोर = 100 x (स्वस्थ + 0.5 x ध्यान चाहिए) / गिने गए खाने।"
+},
+"rp.m3": {
+"en": "Leaf diagnosis: a ready-made Vision Transformer (wambugu71/crop_leaf_diseases_vit, trained on maize, rice, wheat and potato leaves) names the likely disease; damaged area is a rough colour estimate. It only knows the diseases it was trained on and can be wrong on field photos with busy backgrounds. Confirm with a local agriculture officer before spraying.",
+"te": "ఆకు తెగులు పరీక్ష: ముందే తయారైన Vision Transformer మోడల్ (wambugu71/crop_leaf_diseases_vit; మొక్కజొన్న, వరి, గోధుమ, బంగాళాదుంప ఆకులతో నేర్పినది) ఏ తెగులో చెబుతుంది; దెబ్బతిన్న భాగం రంగును బట్టి వేసిన ఉజ్జాయింపు. దానికి నేర్పిన తెగుళ్లు మాత్రమే తెలుసు, గందరగోళంగా ఉన్న నేపథ్యంతో పొలంలో తీసిన ఫోటోల్లో తప్పు చెప్పవచ్చు. పిచికారీకి ముందు స్థానిక వ్యవసాయ అధికారితో నిర్ధారించుకోండి.",
+"hi": "पत्ती रोग जाँच: पहले से बना Vision Transformer मॉडल (wambugu71/crop_leaf_diseases_vit; मक्का, धान, गेहूं और आलू के पत्तों पर सिखाया गया) संभावित रोग का नाम बताता है; खराब हिस्सा रंग से लगाया गया मोटा अंदाज़ा है। उसे सिर्फ़ वही रोग पता हैं जिन पर वह सिखाया गया है, और भीड़-भाड़ वाले पीछे के रंग की खेत की फोटो में गलत हो सकता है। छिड़काव से पहले स्थानीय कृषि अधिकारी से पक्का कर लें।"
+},
+"rp.m4": {
+"en": "VARI uses visible light only, so it shows colour change, not its cause. Yellowing can come from drought, nutrient shortage, disease or growth stage, and lighting changes the values. The gap model has not been validated on real field photographs and the VARI thresholds are defaults to be checked against inspected reference plots. Treat the report as a guide for field scouting, not a diagnosis.",
+"te": "VARI కంటికి కనిపించే కాంతిని మాత్రమే వాడుతుంది, కాబట్టి రంగు మార్పును చూపుతుంది, కారణాన్ని కాదు. పసుపు రంగు కరువు, పోషకాల లోపం, తెగులు లేదా పంట దశ వల్ల రావచ్చు; వెలుతురు మారితే విలువలు కూడా మారుతాయి. ఖాళీల మోడల్‌ను నిజమైన పొలం ఫోటోలపై ఇంకా పరీక్షించలేదు, VARI పరిమితులు డిఫాల్ట్ విలువలు, పరిశీలించిన నమూనా పొలాలతో సరిచూసుకోవాలి. ఈ నివేదికను పొలం పరిశీలనకు మార్గదర్శిగా వాడండి, నిర్ధారణగా కాదు.",
+"hi": "VARI सिर्फ़ दिखने वाली रोशनी इस्तेमाल करता है, इसलिए रंग का बदलाव दिखाता है, कारण नहीं। पीलापन सूखे, पोषक तत्वों की कमी, रोग या फसल की अवस्था से आ सकता है, और रोशनी बदलने से मान भी बदलते हैं। खाली जगह वाले मॉडल को असली खेत की फोटो पर अभी परखा नहीं गया है, और VARI की सीमाएँ डिफ़ॉल्ट हैं जिन्हें जाँचे हुए नमूना खेतों से मिलाना चाहिए। इस रिपोर्ट को खेत की निगरानी का मार्गदर्शक मानें, पक्का निदान नहीं।"
+},
+"guide.maize.common rust.name": {
+"en": "Common rust",
+"te": "సాధారణ తుప్పు తెగులు",
+"hi": "सामान्य रतुआ (गेरुआ)"
+},
+"guide.maize.common rust.kind": {
+"en": "Fungal (Puccinia sorghi)",
+"te": "శిలీంద్ర తెగులు (Puccinia sorghi)",
+"hi": "फफूंद रोग (Puccinia sorghi)"
+},
+"guide.maize.common rust.description": {
+"en": "Small round to oblong reddish-brown pustules on both sides of the leaf that release rusty powder.",
+"te": "ఆకు రెండు వైపులా చిన్న గుండ్రని ఎర్రటి-గోధుమ రంగు బొడిపెలు వస్తాయి, వాటి నుండి తుప్పు రంగు పొడి రాలుతుంది.",
+"hi": "पत्ती के दोनों तरफ छोटे गोल से लंबे लाल-भूरे दाने बनते हैं जिनसे जंग जैसा पाउडर झड़ता है।"
+},
+"guide.maize.common rust.treatment": {
+"en": [
+"Spray a recommended fungicide (for example a mancozeb or propiconazole based product) if pustules are spreading before tasselling",
+"Follow the label dose and the local agriculture officer's advice"
+],
+"te": [
+"పొత్తులు రాకముందు బొడిపెలు వ్యాపిస్తుంటే సిఫార్సు చేసిన శిలీంద్రనాశిని (మాంకోజెబ్ లేదా ప్రొపికొనజోల్) పిచికారీ చేయండి",
+"లేబుల్‌పై ఉన్న మోతాదు, స్థానిక వ్యవసాయ అధికారి సలహా పాటించండి"
+],
+"hi": [
+"अगर दाने भुट्टे निकलने से पहले फैल रहे हों तो सुझाया गया फफूंदनाशक (मैंकोज़ेब या प्रोपिकोनाज़ोल) छिड़कें",
+"लेबल की मात्रा और स्थानीय कृषि अधिकारी की सलाह मानें"
+]
+},
+"guide.maize.common rust.prevention": {
+"en": [
+"Grow tolerant hybrids",
+"Avoid very late sowing",
+"Remove and destroy crop residue after harvest"
+],
+"te": [
+"తెగులును తట్టుకునే హైబ్రిడ్లు వేయండి",
+"చాలా ఆలస్యంగా విత్తవద్దు",
+"కోత తర్వాత పంట అవశేషాలను తీసి నాశనం చేయండి"
+],
+"hi": [
+"रोग सहने वाली संकर किस्में उगाएँ",
+"बहुत देर से बुवाई न करें",
+"कटाई के बाद फसल के अवशेष हटाकर नष्ट करें"
+]
+},
+"guide.maize.gray leaf spot.name": {
+"en": "Gray leaf spot",
+"te": "బూడిద రంగు ఆకు మచ్చ తెగులు",
+"hi": "धूसर पत्ती धब्बा"
+},
+"guide.maize.gray leaf spot.kind": {
+"en": "Fungal (Cercospora zeae-maydis)",
+"te": "శిలీంద్ర తెగులు (Cercospora zeae-maydis)",
+"hi": "फफूंद रोग (Cercospora zeae-maydis)"
+},
+"guide.maize.gray leaf spot.description": {
+"en": "Narrow rectangular grey to tan lesions that run between the leaf veins, worst in warm humid weather.",
+"te": "ఈనెల మధ్య పొడవైన దీర్ఘచతురస్రాకార బూడిద-గోధుమ మచ్చలు వస్తాయి; వెచ్చని, తేమ వాతావరణంలో ఎక్కువ.",
+"hi": "नसों के बीच लंबे आयताकार धूसर-भूरे धब्बे बनते हैं; गर्म और नम मौसम में सबसे ज़्यादा।"
+},
+"guide.maize.gray leaf spot.treatment": {
+"en": [
+"Fungicide (strobilurin or triazole based) at early tassel stage if lesions reach the upper leaves",
+"Follow the label dose"
+],
+"te": [
+"మచ్చలు పై ఆకులకు చేరితే పొత్తులు వచ్చే ముందు దశలో శిలీంద్రనాశిని (స్ట్రోబిలూరిన్ లేదా ట్రయజోల్) పిచికారీ చేయండి",
+"లేబుల్‌పై ఉన్న మోతాదు పాటించండి"
+],
+"hi": [
+"अगर धब्बे ऊपर की पत्तियों तक पहुँचें तो भुट्टे से पहले की अवस्था में फफूंदनाशक (स्ट्रोबिलुरिन या ट्राइएज़ोल) छिड़कें",
+"लेबल की मात्रा मानें"
+]
+},
+"guide.maize.gray leaf spot.prevention": {
+"en": [
+"Rotate with a non-cereal crop",
+"Bury or remove residue",
+"Use tolerant hybrids and avoid dense planting"
+],
+"te": [
+"తృణధాన్యం కాని పంటతో పంట మార్పిడి చేయండి",
+"పంట అవశేషాలను పూడ్చండి లేదా తీసేయండి",
+"తెగులు తట్టుకునే హైబ్రిడ్లు వేయండి, మొక్కలు మరీ దగ్గరగా వేయవద్దు"
+],
+"hi": [
+"अनाज के अलावा दूसरी फसल के साथ फसल चक्र अपनाएँ",
+"अवशेष दबा दें या हटा दें",
+"सहनशील संकर किस्में लगाएँ और पौधे बहुत पास न लगाएँ"
+]
+},
+"guide.maize.leaf blight.name": {
+"en": "Leaf blight (northern corn leaf blight)",
+"te": "ఆకు మాడు తెగులు (ఉత్తర మొక్కజొన్న ఆకు మాడు)",
+"hi": "पत्ती झुलसा (उत्तरी मक्का पत्ती झुलसा)"
+},
+"guide.maize.leaf blight.kind": {
+"en": "Fungal (Exserohilum turcicum)",
+"te": "శిలీంద్ర తెగులు (Exserohilum turcicum)",
+"hi": "फफूंद रोग (Exserohilum turcicum)"
+},
+"guide.maize.leaf blight.description": {
+"en": "Long cigar-shaped grey-green to tan lesions, often several centimetres long.",
+"te": "సిగార్ ఆకారంలో పొడవైన బూడిద-ఆకుపచ్చ నుండి గోధుమ రంగు మచ్చలు, కొన్నిసార్లు చాలా సెంటీమీటర్ల పొడవు.",
+"hi": "सिगार जैसे लंबे धूसर-हरे से भूरे धब्बे, अक्सर कई सेंटीमीटर लंबे।"
+},
+"guide.maize.leaf blight.treatment": {
+"en": [
+"Spray mancozeb or a propiconazole based fungicide when lesions appear on upper leaves",
+"Follow the label dose"
+],
+"te": [
+"పై ఆకులపై మచ్చలు కనబడితే మాంకోజెబ్ లేదా ప్రొపికొనజోల్ శిలీంద్రనాశిని పిచికారీ చేయండి",
+"లేబుల్‌పై ఉన్న మోతాదు పాటించండి"
+],
+"hi": [
+"ऊपर की पत्तियों पर धब्बे दिखें तो मैंकोज़ेब या प्रोपिकोनाज़ोल फफूंदनाशक छिड़कें",
+"लेबल की मात्रा मानें"
+]
+},
+"guide.maize.leaf blight.prevention": {
+"en": [
+"Resistant hybrids",
+"Crop rotation",
+"Destroy infected residue"
+],
+"te": [
+"తట్టుకునే హైబ్రిడ్లు వేయండి",
+"పంట మార్పిడి చేయండి",
+"తెగులు సోకిన అవశేషాలను నాశనం చేయండి"
+],
+"hi": [
+"रोग रोधी संकर किस्में लगाएँ",
+"फसल चक्र अपनाएँ",
+"रोगी अवशेष नष्ट करें"
+]
+},
+"guide.potato.early blight.name": {
+"en": "Early blight",
+"te": "ముందస్తు మాడు తెగులు",
+"hi": "अगेती झुलसा"
+},
+"guide.potato.early blight.kind": {
+"en": "Fungal (Alternaria solani)",
+"te": "శిలీంద్ర తెగులు (Alternaria solani)",
+"hi": "फफूंद रोग (Alternaria solani)"
+},
+"guide.potato.early blight.description": {
+"en": "Dark brown spots with rings like a target, on older leaves first.",
+"te": "ముదురు గోధుమ రంగు మచ్చలు, గురి బోర్డులా వలయాలతో; ముందుగా పాత ఆకులపై వస్తాయి.",
+"hi": "गहरे भूरे धब्बे जिनमें निशाने जैसे छल्ले होते हैं; पहले पुरानी पत्तियों पर आते हैं।"
+},
+"guide.potato.early blight.treatment": {
+"en": [
+"Spray mancozeb or chlorothalonil at the first spots and repeat as per label",
+"Remove badly affected leaves"
+],
+"te": [
+"మొదటి మచ్చలు కనబడగానే మాంకోజెబ్ లేదా క్లోరోథలోనిల్ పిచికారీ చేసి, లేబుల్ ప్రకారం మళ్లీ చేయండి",
+"బాగా దెబ్బతిన్న ఆకులను తీసేయండి"
+],
+"hi": [
+"पहले धब्बे दिखते ही मैंकोज़ेब या क्लोरोथैलोनिल छिड़कें और लेबल के अनुसार दोहराएँ",
+"बहुत खराब पत्तियाँ तोड़कर हटा दें"
+]
+},
+"guide.potato.early blight.prevention": {
+"en": [
+"Use certified seed",
+"Balanced fertiliser, do not starve the crop",
+"Rotate with non-solanaceous crops"
+],
+"te": [
+"ధృవీకరించిన విత్తనం వాడండి",
+"ఎరువులు సమతుల్యంగా వేయండి, పంటను ఆకలితో ఉంచవద్దు",
+"టమోటా, వంకాయ వంటి పంటలు కాకుండా వేరే పంటతో మార్చండి"
+],
+"hi": [
+"प्रमाणित बीज इस्तेमाल करें",
+"संतुलित खाद दें, फसल को भूखा न रखें",
+"टमाटर-बैंगन जैसी फसलों के अलावा दूसरी फसल से चक्र बदलें"
+]
+},
+"guide.potato.late blight.name": {
+"en": "Late blight",
+"te": "ఆలస్య మాడు తెగులు",
+"hi": "पछेती झुलसा"
+},
+"guide.potato.late blight.kind": {
+"en": "Oomycete (Phytophthora infestans)",
+"te": "శిలీంద్రం వంటి సూక్ష్మజీవి (Phytophthora infestans)",
+"hi": "फफूंद जैसा सूक्ष्मजीव (Phytophthora infestans)"
+},
+"guide.potato.late blight.description": {
+"en": "Water-soaked dark patches that spread very fast in cool, wet, cloudy weather; white mould may show under the leaf.",
+"te": "నీటిలో నానినట్టు ముదురు మచ్చలు, చల్లని తడి మబ్బు వాతావరణంలో చాలా వేగంగా వ్యాపిస్తాయి; ఆకు కింద తెల్లని బూజు కనబడవచ్చు.",
+"hi": "पानी में भीगे जैसे गहरे धब्बे, ठंडे नम बादल वाले मौसम में बहुत तेज़ी से फैलते हैं; पत्ती के नीचे सफ़ेद फफूंद दिख सकती है।"
+},
+"guide.potato.late blight.treatment": {
+"en": [
+"Act the same day: spray a protective fungicide such as mancozeb and, if the officer advises, a systemic one (metalaxyl or cymoxanil mixes)",
+"Remove and destroy infected plants"
+],
+"te": [
+"అదే రోజు చర్య తీసుకోండి: మాంకోజెబ్ వంటి రక్షక శిలీంద్రనాశిని పిచికారీ చేయండి; అధికారి సలహా ఇస్తే మెటాలాక్సిల్ లేదా సైమోక్సానిల్ మిశ్రమం వాడండి",
+"తెగులు సోకిన మొక్కలను తీసి నాశనం చేయండి"
+],
+"hi": [
+"उसी दिन कदम उठाएँ: मैंकोज़ेब जैसा सुरक्षात्मक फफूंदनाशक छिड़कें; अधिकारी कहें तो मेटालैक्सिल या साइमोक्सानिल मिश्रण इस्तेमाल करें",
+"रोगी पौधे उखाड़कर नष्ट करें"
+]
+},
+"guide.potato.late blight.prevention": {
+"en": [
+"Certified seed tubers",
+"Avoid overhead irrigation late in the day",
+"Earthing up to protect tubers"
+],
+"te": [
+"ధృవీకరించిన విత్తన దుంపలు వాడండి",
+"సాయంత్రం పై నుండి నీరు పెట్టవద్దు",
+"దుంపలను కాపాడేందుకు మట్టి ఎగదోయండి"
+],
+"hi": [
+"प्रमाणित बीज कंद लें",
+"शाम को ऊपर से सिंचाई न करें",
+"कंदों को बचाने के लिए मिट्टी चढ़ाएँ"
+]
+},
+"guide.rice.brown spot.name": {
+"en": "Brown spot",
+"te": "గోధుమ రంగు మచ్చ తెగులు",
+"hi": "भूरा धब्बा रोग"
+},
+"guide.rice.brown spot.kind": {
+"en": "Fungal (Bipolaris oryzae)",
+"te": "శిలీంద్ర తెగులు (Bipolaris oryzae)",
+"hi": "फफूंद रोग (Bipolaris oryzae)"
+},
+"guide.rice.brown spot.description": {
+"en": "Oval brown spots with a grey centre; linked to poor soil nutrition and water stress.",
+"te": "మధ్యలో బూడిద రంగుతో అండాకార గోధుమ మచ్చలు; నేలలో పోషకాల లోపం, నీటి ఒత్తిడితో సంబంధం ఉంది.",
+"hi": "बीच में धूसर रंग वाले अंडाकार भूरे धब्बे; मिट्टी में पोषण की कमी और पानी की कमी से जुड़ा है।"
+},
+"guide.rice.brown spot.treatment": {
+"en": [
+"Spray mancozeb or a propiconazole based fungicide if spots spread",
+"Correct nutrition (potash and nitrogen balance)"
+],
+"te": [
+"మచ్చలు పెరుగుతుంటే మాంకోజెబ్ లేదా ప్రొపికొనజోల్ పిచికారీ చేయండి",
+"పోషకాలు సరిచేయండి (పొటాష్, నత్రజని సమతుల్యం)"
+],
+"hi": [
+"धब्बे फैलें तो मैंकोज़ेब या प्रोपिकोनाज़ोल छिड़कें",
+"पोषण ठीक करें (पोटाश और नाइट्रोजन का संतुलन)"
+]
+},
+"guide.rice.brown spot.prevention": {
+"en": [
+"Treat seed before sowing",
+"Balanced NPK, add organic manure",
+"Keep the field from drying out"
+],
+"te": [
+"విత్తే ముందు విత్తన శుద్ధి చేయండి",
+"సమతుల్య NPK వేయండి, సేంద్రియ ఎరువు కలపండి",
+"పొలం ఎండిపోకుండా చూడండి"
+],
+"hi": [
+"बुवाई से पहले बीज उपचार करें",
+"संतुलित NPK दें, जैविक खाद मिलाएँ",
+"खेत को सूखने न दें"
+]
+},
+"guide.rice.leaf blast.name": {
+"en": "Leaf blast",
+"te": "అగ్గి తెగులు (ఆకు)",
+"hi": "झोंका रोग (पत्ती ब्लास्ट)"
+},
+"guide.rice.leaf blast.kind": {
+"en": "Fungal (Magnaporthe oryzae)",
+"te": "శిలీంద్ర తెగులు (Magnaporthe oryzae)",
+"hi": "फफूंद रोग (Magnaporthe oryzae)"
+},
+"guide.rice.leaf blast.description": {
+"en": "Spindle or diamond shaped spots with grey centres and brown edges; spreads fast with heavy nitrogen and cloudy humid weather.",
+"te": "మధ్యలో బూడిద రంగు, అంచులు గోధుమ రంగుతో కుదురు లేదా వజ్రాకారపు మచ్చలు; ఎక్కువ నత్రజని, మబ్బు తేమ వాతావరణంలో వేగంగా వ్యాపిస్తుంది.",
+"hi": "बीच में धूसर और किनारे भूरे वाले तकले या हीरे जैसे धब्बे; ज़्यादा नाइट्रोजन और बादल-नमी वाले मौसम में तेज़ी से फैलते हैं।"
+},
+"guide.rice.leaf blast.treatment": {
+"en": [
+"Spray tricyclazole or another blast fungicide recommended locally, early",
+"Stop extra nitrogen top-dressing until it is under control"
+],
+"te": [
+"ముందుగానే ట్రైసైక్లజోల్ లేదా స్థానికంగా సిఫార్సు చేసిన అగ్గి తెగులు మందు పిచికారీ చేయండి",
+"అదుపులోకి వచ్చేవరకు నత్రజని పైపాటు ఎరువు ఆపండి"
+],
+"hi": [
+"शुरू में ही ट्राइसाइक्लाज़ोल या स्थानीय रूप से सुझाई गई झोंका की दवा छिड़कें",
+"रोग काबू में आने तक ऊपर से नाइट्रोजन खाद रोक दें"
+]
+},
+"guide.rice.leaf blast.prevention": {
+"en": [
+"Resistant varieties",
+"Split nitrogen, avoid excess",
+"Seed treatment and clean bunds"
+],
+"te": [
+"తెగులు తట్టుకునే రకాలు వేయండి",
+"నత్రజనిని విడతలుగా వేయండి, ఎక్కువ వేయవద్దు",
+"విత్తన శుద్ధి చేయండి, గట్లు శుభ్రంగా ఉంచండి"
+],
+"hi": [
+"रोग रोधी किस्में लगाएँ",
+"नाइट्रोजन किस्तों में दें, ज़्यादा न दें",
+"बीज उपचार करें और मेड़ साफ़ रखें"
+]
+},
+"guide.rice.hispa.name": {
+"en": "Rice hispa (insect damage)",
+"te": "హిస్పా పురుగు (పురుగు నష్టం)",
+"hi": "हिस्पा कीट (कीट से नुकसान)"
+},
+"guide.rice.hispa.kind": {
+"en": "Insect pest (Dicladispa armigera)",
+"te": "పురుగు (Dicladispa armigera)",
+"hi": "कीट (Dicladispa armigera)"
+},
+"guide.rice.hispa.description": {
+"en": "Beetles and grubs scrape the leaf, leaving white parallel streaks and dried tips. This is a pest, not a fungus.",
+"te": "పురుగులు, లద్దెలు ఆకును గీకి, తెల్లని సమాంతర చారలు, ఎండిన కొనలు వదులుతాయి. ఇది పురుగు, శిలీంద్రం కాదు.",
+"hi": "भृंग और इल्लियाँ पत्ती को खुरचते हैं, जिससे सफ़ेद समानांतर धारियाँ और सूखे सिरे बनते हैं। यह कीट है, फफूंद नहीं।"
+},
+"guide.rice.hispa.treatment": {
+"en": [
+"Clip and destroy affected leaf tips in nurseries",
+"Use the insecticide recommended by the local agriculture office if damage is high"
+],
+"te": [
+"నారుమడిలో దెబ్బతిన్న ఆకు కొనలను కత్తిరించి నాశనం చేయండి",
+"నష్టం ఎక్కువగా ఉంటే స్థానిక వ్యవసాయ కార్యాలయం సిఫార్సు చేసిన పురుగుమందు వాడండి"
+],
+"hi": [
+"नर्सरी में खराब पत्तियों के सिरे काटकर नष्ट करें",
+"नुकसान ज़्यादा हो तो स्थानीय कृषि कार्यालय की सुझाई कीटनाशक दवा इस्तेमाल करें"
+]
+},
+"guide.rice.hispa.prevention": {
+"en": [
+"Avoid excess nitrogen",
+"Remove weeds on bunds",
+"Do not plant very densely"
+],
+"te": [
+"ఎక్కువ నత్రజని వేయవద్దు",
+"గట్ల మీద కలుపు తీసేయండి",
+"మరీ దగ్గరగా నాటవద్దు"
+],
+"hi": [
+"ज़्यादा नाइट्रोजन न दें",
+"मेड़ों से खरपतवार हटाएँ",
+"बहुत घनी रोपाई न करें"
+]
+},
+"guide.wheat.brown rust.name": {
+"en": "Brown (leaf) rust",
+"te": "గోధుమ తుప్పు తెగులు (ఆకు తుప్పు)",
+"hi": "भूरा रतुआ (पत्ती रतुआ)"
+},
+"guide.wheat.brown rust.kind": {
+"en": "Fungal (Puccinia triticina)",
+"te": "శిలీంద్ర తెగులు (Puccinia triticina)",
+"hi": "फफूंद रोग (Puccinia triticina)"
+},
+"guide.wheat.brown rust.description": {
+"en": "Small round orange-brown pustules scattered on the leaf surface.",
+"te": "ఆకు ఉపరితలంపై చిన్న గుండ్రని నారింజ-గోధుమ రంగు బొడిపెలు చెల్లాచెదురుగా ఉంటాయి.",
+"hi": "पत्ती की सतह पर छोटे गोल नारंगी-भूरे दाने बिखरे होते हैं।"
+},
+"guide.wheat.brown rust.treatment": {
+"en": [
+"Spray propiconazole or tebuconazole at the first pustules, as per label",
+"Repeat only if the officer advises"
+],
+"te": [
+"మొదటి బొడిపెలు కనబడగానే లేబుల్ ప్రకారం ప్రొపికొనజోల్ లేదా టెబుకొనజోల్ పిచికారీ చేయండి",
+"అధికారి సలహా ఇస్తేనే మళ్లీ చేయండి"
+],
+"hi": [
+"पहले दाने दिखते ही लेबल के अनुसार प्रोपिकोनाज़ोल या टेबुकोनाज़ोल छिड़कें",
+"अधिकारी कहें तभी दोबारा छिड़कें"
+]
+},
+"guide.wheat.brown rust.prevention": {
+"en": [
+"Resistant varieties",
+"Timely sowing",
+"Remove volunteer wheat plants"
+],
+"te": [
+"తట్టుకునే రకాలు వేయండి",
+"సమయానికి విత్తండి",
+"వాటంతటవే మొలిచిన గోధుమ మొక్కలను తీసేయండి"
+],
+"hi": [
+"रोग रोधी किस्में लगाएँ",
+"समय पर बुवाई करें",
+"अपने आप उगे गेहूं के पौधे हटा दें"
+]
+},
+"guide.wheat.yellow rust.name": {
+"en": "Yellow (stripe) rust",
+"te": "పసుపు తుప్పు తెగులు (చారల తుప్పు)",
+"hi": "पीला रतुआ (धारीदार रतुआ)"
+},
+"guide.wheat.yellow rust.kind": {
+"en": "Fungal (Puccinia striiformis)",
+"te": "శిలీంద్ర తెగులు (Puccinia striiformis)",
+"hi": "फफूंद रोग (Puccinia striiformis)"
+},
+"guide.wheat.yellow rust.description": {
+"en": "Yellow powdery stripes along the leaf veins, favoured by cool, humid weather.",
+"te": "ఆకు ఈనెల వెంట పసుపు పొడి చారలు; చల్లని, తేమ వాతావరణంలో ఎక్కువ.",
+"hi": "पत्ती की नसों के साथ पीले पाउडर जैसी धारियाँ; ठंडे और नम मौसम में ज़्यादा।"
+},
+"guide.wheat.yellow rust.treatment": {
+"en": [
+"Spray propiconazole or tebuconazole early, as per label",
+"Report to the local agriculture office: it can spread to many fields"
+],
+"te": [
+"ముందుగానే లేబుల్ ప్రకారం ప్రొపికొనజోల్ లేదా టెబుకొనజోల్ పిచికారీ చేయండి",
+"స్థానిక వ్యవసాయ కార్యాలయానికి తెలియజేయండి: ఇది చాలా పొలాలకు వ్యాపించవచ్చు"
+],
+"hi": [
+"शुरू में ही लेबल के अनुसार प्रोपिकोनाज़ोल या टेबुकोनाज़ोल छिड़कें",
+"स्थानीय कृषि कार्यालय को बताएँ: यह कई खेतों में फैल सकता है"
+]
+},
+"guide.wheat.yellow rust.prevention": {
+"en": [
+"Resistant varieties",
+"Avoid very early sowing",
+"Do not over-irrigate in cool weather"
+],
+"te": [
+"తట్టుకునే రకాలు వేయండి",
+"చాలా ముందుగా విత్తవద్దు",
+"చల్లని వాతావరణంలో ఎక్కువ నీరు పెట్టవద్దు"
+],
+"hi": [
+"रोग रोधी किस्में लगाएँ",
+"बहुत जल्दी बुवाई न करें",
+"ठंडे मौसम में ज़्यादा सिंचाई न करें"
+]
+}
+}

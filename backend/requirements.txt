@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+torchvision
+segmentation-models-pytorch
+transformers
+opencv-python-headless
+scipy
+numpy
+pillow
+reportlab
+uharfbuzz
+fonttools

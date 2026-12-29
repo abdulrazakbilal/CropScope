@@ -1,0 +1,308 @@
+id,split,file,crop,soil,region,gap_type,severity_mode,altitude_m,original_filename
+1,train,1_train.png,rice paddy,red laterite soil,Telangana,scattered,uniform,6,file_0000000052d88208b2cded045d2223fc.png
+2,train,2_train.png,rice paddy,red laterite soil,Karnataka,scattered,mixed,7,file_0000000069488208a45e92e44012bab9.png
+3,train,3_train.png,rice paddy,red laterite soil,Telangana,scattered,uniform,8,file_000000003ec082119a7b4d3261222bd6.png
+4,train,4_train.png,rice paddy,red laterite soil,Karnataka,scattered,mixed,9,file_00000000b7088211a4082289d22da048.png
+5,test,5_test.png,rice paddy,red laterite soil,Telangana,scattered,uniform,6,file_00000000c634820881f7a75b7b8189cb.png
+6,train,6_train.png,rice paddy,red laterite soil,Karnataka,short_gap,mixed,6,file_0000000093a482119c64ee757fce3e92.png
+7,train,7_train.png,rice paddy,red laterite soil,Telangana,short_gap,uniform,7,file_00000000f70c8208b69bfa7241345a4b.png
+8,train,8_train.png,rice paddy,red laterite soil,Karnataka,short_gap,mixed,6,file_0000000053308208811992c2a2452d85.png
+9,train,9_train.png,rice paddy,red laterite soil,Telangana,short_gap,uniform,7,file_0000000087c882088bb18a8b09582793.png
+10,test,10_test.png,rice paddy,red laterite soil,Karnataka,short_gap,mixed,6,file_00000000f4d8820885c652de34403a9a.png
+11,train,11_train.png,rice paddy,red laterite soil,Telangana,corner,uniform,8,file_00000000b82c82119d08dd8e7a5d4d75.png
+12,train,12_train.png,rice paddy,red laterite soil,Karnataka,corner,mixed,9,file_00000000d0208208b6c33ec70a3c9258.png
+13,train,13_train.png,rice paddy,red laterite soil,Telangana,corner,uniform,6,file_00000000b650820886573294c9874ba9.png
+14,train,14_train.png,rice paddy,red laterite soil,Karnataka,corner,mixed,7,file_000000000f54820888cd6d90f2992c9e.png
+15,test,15_test.png,rice paddy,red laterite soil,Telangana,corner,uniform,8,file_000000001fdc81f4a58f3e22119ecfa1.png
+16,train,16_train.png,rice paddy,red laterite soil,Karnataka,waterlogged,mixed,9,file_000000004830821181e2e3127b3c3fc4.png
+17,train,17_train.png,rice paddy,red laterite soil,Telangana,waterlogged,uniform,6,file_00000000a77082088893986e937bae88.png
+18,train,18_train.png,rice paddy,red laterite soil,Karnataka,waterlogged,mixed,7,file_00000000fca082089b63ce6c1ca6fba9.png
+19,train,19_train.png,rice paddy,red laterite soil,Telangana,waterlogged,uniform,8,file_00000000db588208b257e5e94c232907.png
+20,test,20_test.png,rice paddy,red laterite soil,Karnataka,waterlogged,mixed,9,file_00000000fce48211bb99294c76ad0abd.png
+21,train,21_train.png,rice paddy,black cotton (regur) soil,Tamil Nadu,scattered,mixed,7,file_00000000547082119ee54c32520d0337.png
+22,train,22_train.png,rice paddy,black cotton (regur) soil,Andhra Pradesh,scattered,uniform,8,file_000000006aa88208941596bda54a0811.png
+23,train,23_train.png,rice paddy,black cotton (regur) soil,Tamil Nadu,scattered,mixed,9,file_0000000038d482089d9866aefec2b9bb.png
+24,train,24_train.png,rice paddy,black cotton (regur) soil,Andhra Pradesh,scattered,uniform,6,file_000000000bdc821196d5797f738c8786.png
+25,test,25_test.png,rice paddy,black cotton (regur) soil,Tamil Nadu,scattered,mixed,7,file_000000003d188211bc5a49c32c562c69.png
+26,train,26_train.png,rice paddy,black cotton (regur) soil,Andhra Pradesh,short_gap,uniform,7,file_00000000add882089912266aa2bbbde5.png
+27,train,27_train.png,rice paddy,black cotton (regur) soil,Tamil Nadu,short_gap,mixed,6,file_00000000f6048208acd292d914afff77.png
+28,train,28_train.png,rice paddy,black cotton (regur) soil,Andhra Pradesh,short_gap,uniform,7,file_000000005e748208af1d65d31e3d96f6.png
+29,train,29_train.png,rice paddy,black cotton (regur) soil,Tamil Nadu,short_gap,mixed,6,file_000000002720820883c7f9bee45fa248.png
+30,test,30_test.png,rice paddy,black cotton (regur) soil,Andhra Pradesh,short_gap,uniform,7,file_000000006a548211af12da87fb6ee34a.png
+31,train,31_train.png,rice paddy,black cotton (regur) soil,Tamil Nadu,corner,mixed,9,file_000000008e3c8208a5296fac2862e55d.png
+32,train,32_train.png,rice paddy,black cotton (regur) soil,Andhra Pradesh,corner,uniform,6,file_000000001dec8211a6c294be5d36c123.png
+33,train,33_train.png,rice paddy,black cotton (regur) soil,Tamil Nadu,corner,mixed,7,file_0000000020a0821197216994b41c888e.png
+34,train,34_train.png,rice paddy,black cotton (regur) soil,Andhra Pradesh,corner,uniform,8,file_00000000981482118da2016c232c8460.png
+35,test,35_test.png,rice paddy,black cotton (regur) soil,Tamil Nadu,corner,mixed,9,file_00000000a9ec82119a606402def77770.png
+36,train,36_train.png,rice paddy,black cotton (regur) soil,Andhra Pradesh,waterlogged,uniform,6,file_0000000082108211930934f47cd518dc.png
+37,train,37_train.png,rice paddy,black cotton (regur) soil,Tamil Nadu,waterlogged,mixed,7,file_00000000afc48208a6a1dae33114b688.png
+38,train,38_train.png,rice paddy,black cotton (regur) soil,Andhra Pradesh,waterlogged,uniform,8,file_000000009f74821181e50b04e7287da6.png
+39,train,39_train.png,rice paddy,black cotton (regur) soil,Tamil Nadu,waterlogged,mixed,9,file_0000000042f88208bfab40b90a014ea5.png
+40,test,40_test.png,rice paddy,black cotton (regur) soil,Andhra Pradesh,waterlogged,uniform,6,file_00000000472482088d9d39b0e24dd270.png
+41,train,41_train.png,rice paddy,sandy loam alluvial soil,Karnataka,scattered,uniform,8,file_000000008f90820891ea3c8c4c32cba0.png
+42,train,42_train.png,rice paddy,sandy loam alluvial soil,Telangana,scattered,mixed,9,file_000000004a848208ab9ecb09866e67b4.png
+43,train,43_train.png,rice paddy,sandy loam alluvial soil,Karnataka,scattered,uniform,6,file_00000000f7188211aaee1211be59c77e.png
+44,train,44_train.png,rice paddy,sandy loam alluvial soil,Telangana,scattered,mixed,7,file_0000000042dc8208a9ea672cf5fd9c2f.png
+45,test,45_test.png,rice paddy,sandy loam alluvial soil,Karnataka,scattered,uniform,8,file_000000008c6482118ca2213b4d4cbe2f.png
+46,train,46_train.png,rice paddy,sandy loam alluvial soil,Telangana,short_gap,mixed,6,file_0000000093d8821186816b279a901797.png
+47,train,47_train.png,rice paddy,sandy loam alluvial soil,Karnataka,short_gap,uniform,7,file_00000000e6ac8208b26b96236280a162.png
+48,train,48_train.png,rice paddy,sandy loam alluvial soil,Telangana,short_gap,mixed,6,file_00000000d7188208a3a79de08f1da8d3.png
+49,train,49_train.png,rice paddy,sandy loam alluvial soil,Karnataka,short_gap,uniform,7,file_000000003b7c821196966b81d032d0f0.png
+50,test,50_test.png,rice paddy,sandy loam alluvial soil,Telangana,short_gap,mixed,6,file_0000000064488208a427ea335b486571.png
+51,train,51_train.png,rice paddy,sandy loam alluvial soil,Karnataka,corner,uniform,6,file_00000000f4b882118d6a39ac9b8333ce.png
+52,train,52_train.png,rice paddy,sandy loam alluvial soil,Telangana,corner,mixed,7,file_000000004ce4820886824358e009efe5.png
+53,train,53_train.png,rice paddy,sandy loam alluvial soil,Karnataka,corner,uniform,8,file_00000000cb18820886e020d66aab3cb8.png
+54,train,54_train.png,rice paddy,sandy loam alluvial soil,Telangana,corner,mixed,9,file_0000000013b482088de4c042c84f6457.png
+55,test,55_test.png,rice paddy,sandy loam alluvial soil,Karnataka,corner,uniform,6,file_00000000f7d88211a0f628d28ca73798.png
+56,train,56_train.png,rice paddy,sandy loam alluvial soil,Telangana,waterlogged,mixed,7,file_0000000017ec82119faab68353dd4009.png
+57,train,57_train.png,rice paddy,sandy loam alluvial soil,Karnataka,waterlogged,uniform,8,file_00000000b29482119b4d58a4481c1a1c.png
+58,train,58_train.png,rice paddy,sandy loam alluvial soil,Telangana,waterlogged,mixed,9,file_000000005cfc8211b9773588625a75eb.png
+59,train,59_train.png,rice paddy,sandy loam alluvial soil,Karnataka,waterlogged,uniform,6,file_0000000087f88211beb804c87b39393e.png
+60,test,60_test.png,rice paddy,sandy loam alluvial soil,Telangana,waterlogged,mixed,7,file_000000001cbc8208b5a98ee8ddd24e04.png
+61,train,61_train.png,cotton,red laterite soil,Tamil Nadu,scattered,uniform,7,file_00000000ad78821192d908991750ee1d.png
+62,train,62_train.png,cotton,red laterite soil,Andhra Pradesh,scattered,mixed,8,file_00000000e0b08211b5565b49051e990f.png
+63,train,63_train.png,cotton,red laterite soil,Tamil Nadu,scattered,uniform,9,file_000000005850821186ba67fab3071274.png
+64,train,64_train.png,cotton,red laterite soil,Andhra Pradesh,scattered,mixed,6,file_000000000fe4821197c2b29e9660829f.png
+65,test,65_test.png,cotton,red laterite soil,Tamil Nadu,scattered,uniform,7,file_0000000045008208bcd6e9a6679b2728.png
+66,train,66_train.png,cotton,red laterite soil,Andhra Pradesh,short_gap,mixed,7,file_0000000024c8821191151ed155cc9125.png
+67,train,67_train.png,cotton,red laterite soil,Tamil Nadu,short_gap,uniform,6,file_00000000932c82118f053952ab264784.png
+68,train,68_train.png,cotton,red laterite soil,Andhra Pradesh,short_gap,mixed,7,file_00000000b1e88208aa64a9b3b810f70a.png
+69,train,69_train.png,cotton,red laterite soil,Tamil Nadu,short_gap,uniform,6,file_0000000031788208a4b0b138579b2df8.png
+70,test,70_test.png,cotton,red laterite soil,Andhra Pradesh,short_gap,mixed,7,file_00000000feb082118a7163674b8f1d20.png
+71,train,71_train.png,cotton,red laterite soil,Tamil Nadu,corner,uniform,9,file_0000000056b48208860d65dbaa277949.png
+72,train,72_train.png,cotton,red laterite soil,Andhra Pradesh,corner,mixed,6,file_0000000076dc82118f66ccd9c235a5b5.png
+73,train,73_train.png,cotton,red laterite soil,Tamil Nadu,corner,uniform,7,file_00000000ae788211bb5cab1dc6ed8d02.png
+74,train,74_train.png,cotton,red laterite soil,Andhra Pradesh,corner,mixed,8,file_00000000d5648208b95f2f51bd348015.png
+75,test,75_test.png,cotton,red laterite soil,Tamil Nadu,corner,uniform,9,file_000000000aec82119f6be4851ad28878.png
+76,train,76_train.png,cotton,red laterite soil,Andhra Pradesh,waterlogged,mixed,6,file_0000000037fc8211a8bec572ad4b8a4a.png
+77,train,77_train.png,cotton,red laterite soil,Tamil Nadu,waterlogged,uniform,7,file_000000007b988208967f9fce4d8e93b6.png
+78,train,78_train.png,cotton,red laterite soil,Andhra Pradesh,waterlogged,mixed,8,file_0000000051d082089adeb126f4e0355b.png
+79,train,79_train.png,cotton,red laterite soil,Tamil Nadu,waterlogged,uniform,9,file_00000000758c8211bbe573ec17c48c78.png
+80,test,80_test.png,cotton,red laterite soil,Andhra Pradesh,waterlogged,mixed,6,file_00000000f8e48211945e4df1a4a44323.png
+81,train,81_train.png,cotton,black cotton (regur) soil,Karnataka,scattered,mixed,8,file_00000000757c821190cb138d6ea6d838.png
+82,train,82_train.png,cotton,black cotton (regur) soil,Telangana,scattered,uniform,9,file_000000009ad08211b367b1d68333105e.png
+83,train,83_train.png,cotton,black cotton (regur) soil,Karnataka,scattered,mixed,6,file_00000000c3f882088f31febb23cf5ef3.png
+84,train,84_train.png,cotton,black cotton (regur) soil,Telangana,scattered,uniform,7,file_0000000045f08208860cf8708df70815.png
+85,test,85_test.png,cotton,black cotton (regur) soil,Karnataka,scattered,mixed,8,file_00000000f5d08208906b075264704fff.png
+86,train,86_train.png,cotton,black cotton (regur) soil,Telangana,short_gap,uniform,6,file_000000002d6882118ca6505e17dc66af.png
+87,train,87_train.png,cotton,black cotton (regur) soil,Karnataka,short_gap,mixed,7,file_000000007b5882118160786fd818858a.png
+88,train,88_train.png,cotton,black cotton (regur) soil,Telangana,short_gap,uniform,6,file_000000003b1c8208b335077651b51a29.png
+89,train,89_train.png,cotton,black cotton (regur) soil,Karnataka,short_gap,mixed,7,file_0000000062a8821188b9de3944fd1c26.png
+90,test,90_test.png,cotton,black cotton (regur) soil,Telangana,short_gap,uniform,6,file_000000001d6c82089eea194cdcfc6295.png
+91,train,91_train.png,cotton,black cotton (regur) soil,Karnataka,corner,mixed,6,file_000000009f908208b02ebafa17e4071e.png
+92,train,92_train.png,cotton,black cotton (regur) soil,Telangana,corner,uniform,7,file_00000000e1a482089185f5fc3ec8e91b.png
+93,train,93_train.png,cotton,black cotton (regur) soil,Karnataka,corner,mixed,8,file_0000000015e08211a9bf9ce299b4ca55.png
+94,train,94_train.png,cotton,black cotton (regur) soil,Telangana,corner,uniform,9,file_00000000ca8482088d601d0aa97e63e0.png
+95,test,95_test.png,cotton,black cotton (regur) soil,Karnataka,corner,mixed,6,file_000000005138821193cb25f4744bebd5.png
+96,train,96_train.png,cotton,black cotton (regur) soil,Telangana,waterlogged,uniform,7,file_00000000f6f88208910b67d584f40800.png
+97,train,97_train.png,cotton,black cotton (regur) soil,Karnataka,waterlogged,mixed,8,file_000000007044820895b9be85e15e6a01.png
+98,train,98_train.png,cotton,black cotton (regur) soil,Telangana,waterlogged,uniform,9,file_00000000e23c82089ac93589dd12b178.png
+99,train,99_train.png,cotton,black cotton (regur) soil,Karnataka,waterlogged,mixed,6,file_00000000bcf88208a5c2d1b77255bfa4.png
+100,test,100_test.png,cotton,black cotton (regur) soil,Telangana,waterlogged,uniform,7,file_00000000d3248208b1933040b2a49865.png
+101,train,101_train.png,cotton,sandy loam alluvial soil,Andhra Pradesh,scattered,uniform,9,file_00000000b6a48211a490b42fa5b47a9d.png
+102,train,102_train.png,cotton,sandy loam alluvial soil,Tamil Nadu,scattered,mixed,6,file_00000000351482118f93c56094461183.png
+103,train,103_train.png,cotton,sandy loam alluvial soil,Andhra Pradesh,scattered,uniform,7,file_00000000f5148208b19f8cce32f7c258.png
+104,train,104_train.png,cotton,sandy loam alluvial soil,Tamil Nadu,scattered,mixed,8,file_0000000030148211b4ddaadaa32979b5.png
+105,test,105_test.png,cotton,sandy loam alluvial soil,Andhra Pradesh,scattered,uniform,9,file_000000005d40820891d74aa3f55e5fdf.png
+106,train,106_train.png,cotton,sandy loam alluvial soil,Tamil Nadu,short_gap,mixed,7,file_00000000ccb48211a760ff68dc385a87.png
+107,train,107_train.png,cotton,sandy loam alluvial soil,Andhra Pradesh,short_gap,uniform,6,file_0000000032d88211b39fa5d0c1152928.png
+108,train,108_train.png,cotton,sandy loam alluvial soil,Tamil Nadu,short_gap,mixed,7,file_00000000ede48211b23b601d7e7a504b.png
+109,train,109_train.png,cotton,sandy loam alluvial soil,Andhra Pradesh,short_gap,uniform,6,file_000000004c048208ad2bc11e47f00852.png
+110,test,110_test.png,cotton,sandy loam alluvial soil,Tamil Nadu,short_gap,mixed,7,file_00000000a2c48211b09a14bd9b55f197.png
+111,train,111_train.png,cotton,sandy loam alluvial soil,Andhra Pradesh,corner,uniform,7,file_00000000ac008208ab8693799ff3e769.png
+112,train,112_train.png,cotton,sandy loam alluvial soil,Tamil Nadu,corner,mixed,8,file_00000000d458820883741b8d0e798bec.png
+113,train,113_train.png,cotton,sandy loam alluvial soil,Andhra Pradesh,corner,uniform,9,file_00000000567c8211bbd2a5fc1863def2.png
+114,train,114_train.png,cotton,sandy loam alluvial soil,Tamil Nadu,corner,mixed,6,file_0000000035e08208b89b4ec16098925c.png
+115,test,115_test.png,cotton,sandy loam alluvial soil,Andhra Pradesh,corner,uniform,7,file_0000000057fc8211960e59e854ef6614.png
+116,train,116_train.png,cotton,sandy loam alluvial soil,Tamil Nadu,waterlogged,mixed,8,file_000000004928821191cef18142235a27.png
+117,train,117_train.png,cotton,sandy loam alluvial soil,Andhra Pradesh,waterlogged,uniform,9,file_00000000a6508207935807184e783eb9.png
+118,train,118_train.png,cotton,sandy loam alluvial soil,Tamil Nadu,waterlogged,mixed,6,file_000000003034820894b3007fb0a3b417.png
+119,train,119_train.png,cotton,sandy loam alluvial soil,Andhra Pradesh,waterlogged,uniform,7,file_00000000d5fc8208a1ec9f1e3706fde8.png
+120,test,120_test.png,cotton,sandy loam alluvial soil,Tamil Nadu,waterlogged,mixed,8,file_0000000006dc8211887a44eed72ed962.png
+121,train,121_train.png,groundnut,red laterite soil,Karnataka,scattered,uniform,8,file_00000000188882088f91ff0b1e1d914d.png
+122,train,122_train.png,groundnut,red laterite soil,Telangana,scattered,mixed,9,file_0000000079c88211a7e8526d5ccbd13e.png
+123,train,123_train.png,groundnut,red laterite soil,Karnataka,scattered,uniform,6,file_0000000054c48208bdaac18d6fd43e0d.png
+124,train,124_train.png,groundnut,red laterite soil,Telangana,scattered,mixed,7,file_00000000b008820883edcadc4e94f6b8.png
+125,test,125_test.png,groundnut,red laterite soil,Karnataka,scattered,uniform,8,file_00000000bb8c82108c8882c738832019.png
+126,train,126_train.png,groundnut,red laterite soil,Telangana,short_gap,mixed,6,file_000000007fc08211a0cd5d30303a0a93.png
+127,train,127_train.png,groundnut,red laterite soil,Karnataka,short_gap,uniform,7,file_00000000f2e4821193fbd489d2586a56.png
+128,train,128_train.png,groundnut,red laterite soil,Telangana,short_gap,mixed,6,file_0000000075ac820880762d9346776fea.png
+129,train,129_train.png,groundnut,red laterite soil,Karnataka,short_gap,uniform,7,file_00000000b1e48211a431dbb0f6695d59.png
+130,test,130_test.png,groundnut,red laterite soil,Telangana,short_gap,mixed,6,file_000000001a1c8211b20f196717d809bd.png
+131,train,131_train.png,groundnut,red laterite soil,Karnataka,corner,uniform,6,file_0000000093788211b466a6c459ca1f96.png
+132,train,132_train.png,groundnut,red laterite soil,Telangana,corner,mixed,7,file_0000000063d88208b4cc49cf117dcd57.png
+133,train,133_train.png,groundnut,red laterite soil,Karnataka,corner,uniform,8,file_000000006e748211b714797bff1a9ee6.png
+134,train,134_train.png,groundnut,red laterite soil,Telangana,corner,mixed,9,file_00000000008c82088814a7dca828fe06.png
+135,test,135_test.png,groundnut,red laterite soil,Karnataka,corner,uniform,6,file_000000007eb08211870840fa6e9c5f60.png
+136,train,136_train.png,groundnut,red laterite soil,Telangana,waterlogged,mixed,7,file_0000000082748208afe7344736633cae.png
+137,train,137_train.png,groundnut,red laterite soil,Karnataka,waterlogged,uniform,8,file_00000000ee308211b9943785fe0c12ba.png
+138,train,138_train.png,groundnut,red laterite soil,Telangana,waterlogged,mixed,9,file_000000001c548208b84cfc96717fe44a.png
+139,train,139_train.png,groundnut,red laterite soil,Karnataka,waterlogged,uniform,6,file_00000000cd308211b2a538616be328c3.png
+140,test,140_test.png,groundnut,red laterite soil,Telangana,waterlogged,mixed,7,file_00000000f7ec8211aa0fe834892673c4.png
+141,train,141_train.png,groundnut,black cotton (regur) soil,Andhra Pradesh,scattered,mixed,9,file_000000003de88211b707000d800cae05.png
+142,train,142_train.png,groundnut,black cotton (regur) soil,Tamil Nadu,scattered,uniform,6,file_000000009c3c82118bf787e45909b25e.png
+143,train,143_train.png,groundnut,black cotton (regur) soil,Andhra Pradesh,scattered,mixed,7,file_0000000049ec8211ade3365e32d3cfe0.png
+144,train,144_train.png,groundnut,black cotton (regur) soil,Tamil Nadu,scattered,uniform,8,file_00000000769c82088b187c15b8f15ca6.png
+145,test,145_test.png,groundnut,black cotton (regur) soil,Andhra Pradesh,scattered,mixed,9,file_00000000839882118b36af9ce3b8c874.png
+146,train,146_train.png,groundnut,black cotton (regur) soil,Tamil Nadu,short_gap,uniform,7,file_00000000a6f08211806dd13a0fcbd18e.png
+147,train,147_train.png,groundnut,black cotton (regur) soil,Andhra Pradesh,short_gap,mixed,6,file_000000009c5082118299ec4673ef6b65.png
+148,train,148_train.png,groundnut,black cotton (regur) soil,Tamil Nadu,short_gap,uniform,7,file_00000000cce882119d35bc27bd79b895.png
+149,train,149_train.png,groundnut,black cotton (regur) soil,Andhra Pradesh,short_gap,mixed,6,file_00000000685482118c6c58f1b5e700a8.png
+150,test,150_test.png,groundnut,black cotton (regur) soil,Tamil Nadu,short_gap,uniform,7,file_0000000089f4821187be2195b8925c6d.png
+151,train,151_train.png,groundnut,black cotton (regur) soil,Andhra Pradesh,corner,mixed,7,"ChatGPT Image Sep 28, 2026, 02_17_08 PM.png"
+152,train,152_train.png,groundnut,black cotton (regur) soil,Tamil Nadu,corner,uniform,8,"ChatGPT Image Sep 28, 2026, 02_17_12 PM.png"
+153,train,153_train.png,groundnut,black cotton (regur) soil,Andhra Pradesh,corner,mixed,9,"ChatGPT Image Sep 28, 2026, 02_17_21 PM.png"
+154,train,154_train.png,groundnut,black cotton (regur) soil,Tamil Nadu,corner,uniform,6,"ChatGPT Image Sep 28, 2026, 02_17_25 PM.png"
+155,test,155_test.png,groundnut,black cotton (regur) soil,Andhra Pradesh,corner,mixed,7,"ChatGPT Image Sep 28, 2026, 02_17_43 PM.png"
+156,train,156_train.png,groundnut,black cotton (regur) soil,Tamil Nadu,waterlogged,uniform,8,"ChatGPT Image Sep 28, 2026, 02_17_47 PM.png"
+157,train,157_train.png,groundnut,black cotton (regur) soil,Andhra Pradesh,waterlogged,mixed,9,"ChatGPT Image Sep 28, 2026, 02_18_19 PM.png"
+158,train,158_train.png,groundnut,black cotton (regur) soil,Tamil Nadu,waterlogged,uniform,6,"ChatGPT Image Sep 28, 2026, 02_18_21 PM.png"
+159,train,159_train.png,groundnut,black cotton (regur) soil,Andhra Pradesh,waterlogged,mixed,7,"ChatGPT Image Sep 28, 2026, 02_18_24 PM.png"
+160,test,160_test.png,groundnut,black cotton (regur) soil,Tamil Nadu,waterlogged,uniform,8,"ChatGPT Image Sep 28, 2026, 02_18_28 PM.png"
+161,train,161_train.png,groundnut,sandy loam alluvial soil,Telangana,scattered,uniform,6,"ChatGPT Image Sep 28, 2026, 02_18_32 PM.png"
+162,train,162_train.png,groundnut,sandy loam alluvial soil,Karnataka,scattered,mixed,7,"ChatGPT Image Sep 28, 2026, 02_18_35 PM.png"
+163,train,163_train.png,groundnut,sandy loam alluvial soil,Telangana,scattered,uniform,8,"ChatGPT Image Sep 28, 2026, 02_18_38 PM.png"
+164,train,164_train.png,groundnut,sandy loam alluvial soil,Karnataka,scattered,mixed,9,"ChatGPT Image Sep 28, 2026, 02_18_43 PM.png"
+165,test,165_test.png,groundnut,sandy loam alluvial soil,Telangana,scattered,uniform,6,"ChatGPT Image Sep 28, 2026, 02_18_46 PM.png"
+166,train,166_train.png,groundnut,sandy loam alluvial soil,Karnataka,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_18_59 PM.png"
+167,train,167_train.png,groundnut,sandy loam alluvial soil,Telangana,short_gap,uniform,7,"ChatGPT Image Sep 28, 2026, 02_19_03 PM.png"
+168,train,168_train.png,groundnut,sandy loam alluvial soil,Karnataka,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_19_06 PM.png"
+169,train,169_train.png,groundnut,sandy loam alluvial soil,Telangana,short_gap,uniform,7,"ChatGPT Image Sep 28, 2026, 02_19_10 PM.png"
+170,test,170_test.png,groundnut,sandy loam alluvial soil,Karnataka,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_19_14 PM.png"
+171,train,171_train.png,groundnut,sandy loam alluvial soil,Telangana,corner,uniform,8,"ChatGPT Image Sep 28, 2026, 02_19_18 PM.png"
+172,train,172_train.png,groundnut,sandy loam alluvial soil,Karnataka,corner,mixed,9,"ChatGPT Image Sep 28, 2026, 02_19_23 PM.png"
+173,train,173_train.png,groundnut,sandy loam alluvial soil,Telangana,corner,uniform,6,"ChatGPT Image Sep 28, 2026, 02_19_27 PM.png"
+174,train,174_train.png,groundnut,sandy loam alluvial soil,Karnataka,corner,mixed,7,"ChatGPT Image Sep 28, 2026, 02_19_30 PM.png"
+175,test,175_test.png,groundnut,sandy loam alluvial soil,Telangana,corner,uniform,8,"ChatGPT Image Sep 28, 2026, 02_19_36 PM.png"
+176,train,176_train.png,groundnut,sandy loam alluvial soil,Karnataka,waterlogged,mixed,9,"ChatGPT Image Sep 28, 2026, 02_19_40 PM.png"
+177,train,177_train.png,groundnut,sandy loam alluvial soil,Telangana,waterlogged,uniform,6,"ChatGPT Image Sep 28, 2026, 02_19_45 PM.png"
+178,train,178_train.png,groundnut,sandy loam alluvial soil,Karnataka,waterlogged,mixed,7,"ChatGPT Image Sep 28, 2026, 02_19_49 PM.png"
+179,train,179_train.png,groundnut,sandy loam alluvial soil,Telangana,waterlogged,uniform,8,"ChatGPT Image Sep 28, 2026, 02_19_52 PM.png"
+180,test,180_test.png,groundnut,sandy loam alluvial soil,Karnataka,waterlogged,mixed,9,"ChatGPT Image Sep 28, 2026, 02_19_55 PM.png"
+181,train,181_train.png,maize,red laterite soil,Andhra Pradesh,scattered,uniform,9,"ChatGPT Image Sep 28, 2026, 02_20_01 PM.png"
+182,train,182_train.png,maize,red laterite soil,Tamil Nadu,scattered,mixed,6,"ChatGPT Image Sep 28, 2026, 02_20_06 PM.png"
+183,train,183_train.png,maize,red laterite soil,Andhra Pradesh,scattered,uniform,7,"ChatGPT Image Sep 28, 2026, 02_20_11 PM.png"
+184,train,184_train.png,maize,red laterite soil,Tamil Nadu,scattered,mixed,8,"ChatGPT Image Sep 28, 2026, 02_20_15 PM.png"
+185,test,185_test.png,maize,red laterite soil,Andhra Pradesh,scattered,uniform,9,"ChatGPT Image Sep 28, 2026, 02_20_19 PM.png"
+186,train,186_train.png,maize,red laterite soil,Tamil Nadu,short_gap,mixed,7,"ChatGPT Image Sep 28, 2026, 02_20_24 PM.png"
+187,train,187_train.png,maize,red laterite soil,Andhra Pradesh,short_gap,uniform,6,"ChatGPT Image Sep 28, 2026, 02_20_38 PM.png"
+188,train,188_train.png,maize,red laterite soil,Tamil Nadu,short_gap,mixed,7,"ChatGPT Image Sep 28, 2026, 02_20_40 PM.png"
+189,train,189_train.png,maize,red laterite soil,Andhra Pradesh,short_gap,uniform,6,"ChatGPT Image Sep 28, 2026, 02_20_48 PM.png"
+190,test,190_test.png,maize,red laterite soil,Tamil Nadu,short_gap,mixed,7,"ChatGPT Image Sep 28, 2026, 02_20_51 PM.png"
+191,train,191_train.png,maize,red laterite soil,Andhra Pradesh,corner,uniform,7,"ChatGPT Image Sep 28, 2026, 02_20_56 PM.png"
+192,train,192_train.png,maize,red laterite soil,Tamil Nadu,corner,mixed,8,"ChatGPT Image Sep 28, 2026, 02_21_00 PM.png"
+193,train,193_train.png,maize,red laterite soil,Andhra Pradesh,corner,uniform,9,"ChatGPT Image Sep 28, 2026, 02_21_07 PM.png"
+194,train,194_train.png,maize,red laterite soil,Tamil Nadu,corner,mixed,6,"ChatGPT Image Sep 28, 2026, 02_21_11 PM.png"
+195,test,195_test.png,maize,red laterite soil,Andhra Pradesh,corner,uniform,7,"ChatGPT Image Sep 28, 2026, 02_21_14 PM.png"
+196,train,196_train.png,maize,red laterite soil,Tamil Nadu,waterlogged,mixed,8,"ChatGPT Image Sep 28, 2026, 02_21_18 PM.png"
+197,train,197_train.png,maize,red laterite soil,Andhra Pradesh,waterlogged,uniform,9,"ChatGPT Image Sep 28, 2026, 02_21_22 PM.png"
+198,train,198_train.png,maize,red laterite soil,Tamil Nadu,waterlogged,mixed,6,"ChatGPT Image Sep 28, 2026, 02_21_27 PM.png"
+199,train,199_train.png,maize,red laterite soil,Andhra Pradesh,waterlogged,uniform,7,"ChatGPT Image Sep 28, 2026, 02_21_32 PM.png"
+200,test,200_test.png,maize,red laterite soil,Tamil Nadu,waterlogged,mixed,8,"ChatGPT Image Sep 28, 2026, 02_21_35 PM.png"
+201,train,201_train.png,maize,black cotton (regur) soil,Telangana,scattered,mixed,6,"ChatGPT Image Sep 28, 2026, 02_21_43 PM.png"
+202,train,202_train.png,maize,black cotton (regur) soil,Karnataka,scattered,uniform,7,"ChatGPT Image Sep 28, 2026, 02_21_46 PM.png"
+203,train,203_train.png,maize,black cotton (regur) soil,Telangana,scattered,mixed,8,"ChatGPT Image Sep 28, 2026, 02_21_50 PM.png"
+204,train,204_train.png,maize,black cotton (regur) soil,Karnataka,scattered,uniform,9,"ChatGPT Image Sep 28, 2026, 02_21_59 PM.png"
+205,test,205_test.png,maize,black cotton (regur) soil,Telangana,scattered,mixed,6,"ChatGPT Image Sep 28, 2026, 02_22_04 PM.png"
+206,train,206_train.png,maize,black cotton (regur) soil,Karnataka,short_gap,uniform,6,"ChatGPT Image Sep 28, 2026, 02_22_13 PM.png"
+207,train,207_train.png,maize,black cotton (regur) soil,Telangana,short_gap,mixed,7,"ChatGPT Image Sep 28, 2026, 02_22_18 PM.png"
+208,train,208_train.png,maize,black cotton (regur) soil,Karnataka,short_gap,uniform,6,"ChatGPT Image Sep 28, 2026, 02_22_23 PM.png"
+209,train,209_train.png,maize,black cotton (regur) soil,Telangana,short_gap,mixed,7,"ChatGPT Image Sep 28, 2026, 02_22_28 PM.png"
+210,test,210_test.png,maize,black cotton (regur) soil,Karnataka,short_gap,uniform,6,"ChatGPT Image Sep 28, 2026, 02_22_34 PM.png"
+211,train,211_train.png,maize,black cotton (regur) soil,Telangana,corner,mixed,8,"ChatGPT Image Sep 28, 2026, 02_22_42 PM.png"
+212,train,212_train.png,maize,black cotton (regur) soil,Karnataka,corner,uniform,9,"ChatGPT Image Sep 28, 2026, 02_22_48 PM.png"
+213,train,213_train.png,maize,black cotton (regur) soil,Telangana,corner,mixed,6,"ChatGPT Image Sep 28, 2026, 02_22_58 PM.png"
+214,train,214_train.png,maize,black cotton (regur) soil,Karnataka,corner,uniform,7,"ChatGPT Image Sep 28, 2026, 02_23_05 PM.png"
+215,test,215_test.png,maize,black cotton (regur) soil,Telangana,corner,mixed,8,"ChatGPT Image Sep 28, 2026, 02_23_37 PM.png"
+216,train,216_train.png,maize,black cotton (regur) soil,Karnataka,waterlogged,uniform,9,"ChatGPT Image Sep 28, 2026, 02_23_42 PM.png"
+217,train,217_train.png,maize,black cotton (regur) soil,Telangana,waterlogged,mixed,6,"ChatGPT Image Sep 28, 2026, 02_23_47 PM.png"
+218,train,218_train.png,maize,black cotton (regur) soil,Karnataka,waterlogged,uniform,7,"ChatGPT Image Sep 28, 2026, 02_23_56 PM.png"
+219,train,219_train.png,maize,black cotton (regur) soil,Telangana,waterlogged,mixed,8,"ChatGPT Image Sep 28, 2026, 02_24_00 PM.png"
+220,test,220_test.png,maize,black cotton (regur) soil,Karnataka,waterlogged,uniform,9,"ChatGPT Image Sep 28, 2026, 02_24_05 PM.png"
+221,train,221_train.png,maize,sandy loam alluvial soil,Tamil Nadu,scattered,uniform,7,"ChatGPT Image Sep 28, 2026, 02_24_08 PM.png"
+222,train,222_train.png,maize,sandy loam alluvial soil,Andhra Pradesh,scattered,mixed,8,"ChatGPT Image Sep 28, 2026, 02_24_15 PM.png"
+223,train,223_train.png,maize,sandy loam alluvial soil,Tamil Nadu,scattered,uniform,9,"ChatGPT Image Sep 28, 2026, 02_24_26 PM.png"
+224,train,224_train.png,maize,sandy loam alluvial soil,Andhra Pradesh,scattered,mixed,6,"ChatGPT Image Sep 28, 2026, 02_24_29 PM.png"
+225,test,225_test.png,maize,sandy loam alluvial soil,Tamil Nadu,scattered,uniform,7,"ChatGPT Image Sep 28, 2026, 02_24_36 PM.png"
+226,train,226_train.png,maize,sandy loam alluvial soil,Andhra Pradesh,short_gap,mixed,7,"ChatGPT Image Sep 28, 2026, 02_24_42 PM.png"
+227,train,227_train.png,maize,sandy loam alluvial soil,Tamil Nadu,short_gap,uniform,6,"ChatGPT Image Sep 28, 2026, 02_24_47 PM.png"
+228,train,228_train.png,maize,sandy loam alluvial soil,Andhra Pradesh,short_gap,mixed,7,"ChatGPT Image Sep 28, 2026, 02_24_51 PM.png"
+229,train,229_train.png,maize,sandy loam alluvial soil,Tamil Nadu,short_gap,uniform,6,"ChatGPT Image Sep 28, 2026, 02_24_59 PM.png"
+230,test,230_test.png,maize,sandy loam alluvial soil,Andhra Pradesh,short_gap,mixed,7,"ChatGPT Image Sep 28, 2026, 02_26_08 PM.png"
+231,train,231_train.png,maize,sandy loam alluvial soil,Tamil Nadu,corner,uniform,9,"ChatGPT Image Sep 28, 2026, 02_26_12 PM.png"
+232,train,232_train.png,maize,sandy loam alluvial soil,Andhra Pradesh,corner,mixed,6,"ChatGPT Image Sep 28, 2026, 02_26_18 PM.png"
+233,train,233_train.png,maize,sandy loam alluvial soil,Tamil Nadu,corner,uniform,7,"ChatGPT Image Sep 28, 2026, 02_26_28 PM.png"
+234,train,234_train.png,maize,sandy loam alluvial soil,Andhra Pradesh,corner,mixed,8,"ChatGPT Image Sep 28, 2026, 02_26_33 PM.png"
+235,test,235_test.png,maize,sandy loam alluvial soil,Tamil Nadu,corner,uniform,9,"ChatGPT Image Sep 28, 2026, 02_26_38 PM.png"
+236,train,236_train.png,maize,sandy loam alluvial soil,Andhra Pradesh,waterlogged,mixed,6,"ChatGPT Image Sep 28, 2026, 02_26_46 PM.png"
+237,train,237_train.png,maize,sandy loam alluvial soil,Tamil Nadu,waterlogged,uniform,7,"ChatGPT Image Sep 28, 2026, 02_26_51 PM.png"
+238,train,238_train.png,maize,sandy loam alluvial soil,Andhra Pradesh,waterlogged,mixed,8,"ChatGPT Image Sep 28, 2026, 02_26_57 PM.png"
+239,train,239_train.png,maize,sandy loam alluvial soil,Tamil Nadu,waterlogged,uniform,9,"ChatGPT Image Sep 28, 2026, 02_27_02 PM.png"
+240,test,240_test.png,maize,sandy loam alluvial soil,Andhra Pradesh,waterlogged,mixed,6,"ChatGPT Image Sep 28, 2026, 02_27_07 PM.png"
+241,train,241_train.png,sugarcane,red laterite soil,Telangana,scattered,uniform,6,"ChatGPT Image Sep 28, 2026, 02_27_13 PM.png"
+242,train,242_train.png,sugarcane,red laterite soil,Karnataka,scattered,mixed,7,"ChatGPT Image Sep 28, 2026, 02_27_18 PM.png"
+243,train,243_train.png,sugarcane,red laterite soil,Telangana,scattered,uniform,8,"ChatGPT Image Sep 28, 2026, 02_27_25 PM.png"
+244,train,244_train.png,sugarcane,red laterite soil,Karnataka,scattered,mixed,9,"ChatGPT Image Sep 28, 2026, 02_27_30 PM.png"
+245,test,245_test.png,sugarcane,red laterite soil,Telangana,scattered,uniform,6,"ChatGPT Image Sep 28, 2026, 02_27_37 PM.png"
+246,train,246_train.png,sugarcane,red laterite soil,Karnataka,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_27_43 PM.png"
+247,train,247_train.png,sugarcane,red laterite soil,Telangana,short_gap,uniform,7,"ChatGPT Image Sep 28, 2026, 02_27_47 PM.png"
+248,train,248_train.png,sugarcane,red laterite soil,Karnataka,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_27_51 PM.png"
+249,train,249_train.png,sugarcane,red laterite soil,Telangana,short_gap,uniform,7,"ChatGPT Image Sep 28, 2026, 02_27_57 PM.png"
+250,test,250_test.png,sugarcane,red laterite soil,Karnataka,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_28_03 PM.png"
+251,train,251_train.png,sugarcane,red laterite soil,Telangana,corner,uniform,8,"ChatGPT Image Sep 28, 2026, 02_28_08 PM.png"
+252,train,252_train.png,sugarcane,red laterite soil,Karnataka,corner,mixed,9,"ChatGPT Image Sep 28, 2026, 02_28_15 PM.png"
+253,train,253_train.png,sugarcane,red laterite soil,Telangana,corner,uniform,6,"ChatGPT Image Sep 28, 2026, 02_28_20 PM.png"
+254,train,254_train.png,sugarcane,red laterite soil,Karnataka,corner,mixed,7,"ChatGPT Image Sep 28, 2026, 02_28_25 PM.png"
+255,test,255_test.png,sugarcane,red laterite soil,Telangana,corner,uniform,8,"ChatGPT Image Sep 28, 2026, 02_28_33 PM.png"
+256,train,256_train.png,sugarcane,red laterite soil,Karnataka,waterlogged,mixed,9,"ChatGPT Image Sep 28, 2026, 02_28_36 PM.png"
+257,train,257_train.png,sugarcane,red laterite soil,Telangana,waterlogged,uniform,6,"ChatGPT Image Sep 28, 2026, 02_28_39 PM.png"
+258,train,258_train.png,sugarcane,red laterite soil,Karnataka,waterlogged,mixed,7,"ChatGPT Image Sep 28, 2026, 02_28_47 PM.png"
+259,train,259_train.png,sugarcane,red laterite soil,Telangana,waterlogged,uniform,8,"ChatGPT Image Sep 28, 2026, 02_28_51 PM.png"
+260,test,260_test.png,sugarcane,red laterite soil,Karnataka,waterlogged,mixed,9,"ChatGPT Image Sep 28, 2026, 02_29_01 PM.png"
+261,train,261_train.png,sugarcane,black cotton (regur) soil,Tamil Nadu,scattered,mixed,7,"ChatGPT Image Sep 28, 2026, 02_29_04 PM.png"
+262,train,262_train.png,sugarcane,black cotton (regur) soil,Andhra Pradesh,scattered,uniform,8,"ChatGPT Image Sep 28, 2026, 02_29_10 PM.png"
+263,train,263_train.png,sugarcane,black cotton (regur) soil,Tamil Nadu,scattered,mixed,9,"ChatGPT Image Sep 28, 2026, 02_29_13 PM.png"
+264,train,264_train.png,sugarcane,black cotton (regur) soil,Andhra Pradesh,scattered,uniform,6,"ChatGPT Image Sep 28, 2026, 02_29_19 PM.png"
+265,test,265_test.png,sugarcane,black cotton (regur) soil,Tamil Nadu,scattered,mixed,7,"ChatGPT Image Sep 28, 2026, 02_29_30 PM.png"
+266,train,266_train.png,sugarcane,black cotton (regur) soil,Andhra Pradesh,short_gap,uniform,7,"ChatGPT Image Sep 28, 2026, 02_29_43 PM.png"
+267,train,267_train.png,sugarcane,black cotton (regur) soil,Tamil Nadu,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_30_01 PM.png"
+268,train,268_train.png,sugarcane,black cotton (regur) soil,Andhra Pradesh,short_gap,uniform,7,"ChatGPT Image Sep 28, 2026, 02_30_14 PM.png"
+269,train,269_train.png,sugarcane,black cotton (regur) soil,Tamil Nadu,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_30_24 PM.png"
+270,test,270_test.png,sugarcane,black cotton (regur) soil,Andhra Pradesh,short_gap,uniform,7,"ChatGPT Image Sep 28, 2026, 02_30_32 PM.png"
+271,train,271_train.png,sugarcane,black cotton (regur) soil,Tamil Nadu,corner,mixed,9,"ChatGPT Image Sep 28, 2026, 02_30_47 PM.png"
+272,train,272_train.png,sugarcane,black cotton (regur) soil,Andhra Pradesh,corner,uniform,6,"ChatGPT Image Sep 28, 2026, 02_30_50 PM.png"
+273,train,273_train.png,sugarcane,black cotton (regur) soil,Tamil Nadu,corner,mixed,7,"ChatGPT Image Sep 28, 2026, 02_30_55 PM.png"
+274,train,274_train.png,sugarcane,black cotton (regur) soil,Andhra Pradesh,corner,uniform,8,"ChatGPT Image Sep 28, 2026, 02_31_00 PM.png"
+275,test,275_test.png,sugarcane,black cotton (regur) soil,Tamil Nadu,corner,mixed,9,"ChatGPT Image Sep 28, 2026, 02_31_06 PM.png"
+276,train,276_train.png,sugarcane,black cotton (regur) soil,Andhra Pradesh,waterlogged,uniform,6,"ChatGPT Image Sep 28, 2026, 02_31_14 PM.png"
+277,train,277_train.png,sugarcane,black cotton (regur) soil,Tamil Nadu,waterlogged,mixed,7,"ChatGPT Image Sep 28, 2026, 02_31_18 PM.png"
+278,train,278_train.png,sugarcane,black cotton (regur) soil,Andhra Pradesh,waterlogged,uniform,8,"ChatGPT Image Sep 28, 2026, 02_31_21 PM.png"
+279,train,279_train.png,sugarcane,black cotton (regur) soil,Tamil Nadu,waterlogged,mixed,9,"ChatGPT Image Sep 28, 2026, 02_31_24 PM.png"
+280,test,280_test.png,sugarcane,black cotton (regur) soil,Andhra Pradesh,waterlogged,uniform,6,"ChatGPT Image Sep 28, 2026, 02_31_33 PM.png"
+281,train,281_train.png,sugarcane,sandy loam alluvial soil,Karnataka,scattered,uniform,8,"ChatGPT Image Sep 28, 2026, 02_31_42 PM.png"
+282,train,282_train.png,sugarcane,sandy loam alluvial soil,Telangana,scattered,mixed,9,"ChatGPT Image Sep 28, 2026, 02_32_14 PM.png"
+283,train,283_train.png,sugarcane,sandy loam alluvial soil,Karnataka,scattered,uniform,6,"ChatGPT Image Sep 28, 2026, 02_32_38 PM.png"
+284,train,284_train.png,sugarcane,sandy loam alluvial soil,Telangana,scattered,mixed,7,"ChatGPT Image Sep 28, 2026, 02_32_52 PM.png"
+285,test,285_test.png,sugarcane,sandy loam alluvial soil,Karnataka,scattered,uniform,8,"ChatGPT Image Sep 28, 2026, 02_33_01 PM.png"
+286,train,286_train.png,sugarcane,sandy loam alluvial soil,Telangana,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_33_06 PM.png"
+287,train,287_train.png,sugarcane,sandy loam alluvial soil,Karnataka,short_gap,uniform,7,"ChatGPT Image Sep 28, 2026, 02_33_08 PM.png"
+288,train,288_train.png,sugarcane,sandy loam alluvial soil,Telangana,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_33_16 PM.png"
+289,train,289_train.png,sugarcane,sandy loam alluvial soil,Karnataka,short_gap,uniform,7,"ChatGPT Image Sep 28, 2026, 02_33_20 PM.png"
+290,test,290_test.png,sugarcane,sandy loam alluvial soil,Telangana,short_gap,mixed,6,"ChatGPT Image Sep 28, 2026, 02_33_25 PM.png"
+291,train,291_train.png,sugarcane,sandy loam alluvial soil,Karnataka,corner,uniform,6,"ChatGPT Image Sep 28, 2026, 02_33_28 PM.png"
+292,train,292_train.png,sugarcane,sandy loam alluvial soil,Telangana,corner,mixed,7,"ChatGPT Image Sep 28, 2026, 02_33_32 PM.png"
+293,train,293_train.png,sugarcane,sandy loam alluvial soil,Karnataka,corner,uniform,8,"ChatGPT Image Sep 28, 2026, 02_33_35 PM.png"
+294,train,294_train.png,sugarcane,sandy loam alluvial soil,Telangana,corner,mixed,9,"ChatGPT Image Sep 28, 2026, 02_33_39 PM.png"
+295,test,295_test.png,sugarcane,sandy loam alluvial soil,Karnataka,corner,uniform,6,"ChatGPT Image Sep 28, 2026, 02_33_43 PM.png"
+296,train,296_train.png,sugarcane,sandy loam alluvial soil,Telangana,waterlogged,mixed,7,"ChatGPT Image Sep 28, 2026, 02_33_49 PM.png"
+297,train,297_train.png,sugarcane,sandy loam alluvial soil,Karnataka,waterlogged,uniform,8,"ChatGPT Image Sep 28, 2026, 02_33_52 PM.png"
+298,train,298_train.png,sugarcane,sandy loam alluvial soil,Telangana,waterlogged,mixed,9,"ChatGPT Image Sep 28, 2026, 02_33_55 PM.png"
+299,train,299_train.png,sugarcane,sandy loam alluvial soil,Karnataka,waterlogged,uniform,6,"ChatGPT Image Sep 28, 2026, 02_34_01 PM.png"
+300,test,300_test.png,sugarcane,sandy loam alluvial soil,Telangana,waterlogged,mixed,7,"ChatGPT Image Sep 28, 2026, 02_34_05 PM.png"
+301,train,301_train.png,,,,,,,"ChatGPT Image Sep 28, 2026, 02_34_12 PM.png"
+302,train,302_train.png,,,,,,,"ChatGPT Image Sep 28, 2026, 02_34_54 PM.png"
+303,train,303_train.png,,,,,,,"ChatGPT Image Sep 28, 2026, 02_34_59 PM.png"
+304,train,304_train.png,,,,,,,"ChatGPT Image Sep 28, 2026, 02_35_12 PM.png"
+305,test,305_test.png,,,,,,,"ChatGPT Image Sep 28, 2026, 02_35_17 PM.png"
+306,train,306_train.png,,,,,,,"ChatGPT Image Sep 28, 2026, 02_35_22 PM.png"
+307,train,307_train.png,,,,,,,"ChatGPT Image Sep 28, 2026, 02_35_27 PM.png"

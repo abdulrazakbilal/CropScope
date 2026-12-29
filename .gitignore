@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+.angular/
+.DS_Store
+*.log
+outputs/
+# temporary folders made while the leaf model is converted
+backend/models/leaf_vit_old/
+backend/models/leaf_vit_download/
+backend/models/leaf_vit_sharded/
+data/leaf_photos/*
+data/.thumbs/

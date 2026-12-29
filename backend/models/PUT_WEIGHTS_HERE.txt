@@ -1,0 +1,1 @@
+Put unet_r34_best.pt here (python scripts/get_weights.py <zip> does it for you).

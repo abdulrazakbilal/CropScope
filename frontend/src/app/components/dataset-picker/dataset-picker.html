@@ -1,0 +1,44 @@
+<div class="backdrop" (click)="closed.emit()"></div>
+<section class="dialog" role="dialog" tabindex="-1" aria-modal="true" [attr.aria-label]="t('pk.aria', { name: title() })">
+  <header>
+    <div>
+      <h2>{{ title() }}</h2>
+      <p>
+        @if (data().source === 'demo') {
+          {{ t('pk.demo', { folder: data().folder }) }}
+        } @else if (data().source === 'empty') {
+          {{ t('pk.empty', { folder: data().folder }) }}
+        } @else {
+          {{ t('pk.ok', { room: room(), count: data().count, folder: data().folder }) }}
+        }
+      </p>
+    </div>
+    @if (data().groups.length > 1) {
+      <label class="filter">{{ kind() === 'gap' ? t('pk.split') : t('pk.class') }}
+        <select (change)="setGroup($event)">
+          <option value="all">{{ t('pk.all', { n: data().count }) }}</option>
+          @for (g of data().groups; track g) { <option [value]="g">{{ g }}</option> }
+        </select>
+      </label>
+    }
+  </header>
+
+  <div class="grid">
+    @for (it of shown(); track it.file) {
+      <button type="button" class="tile" [class.on]="selected().includes(it.file)" (click)="toggle(it.file)"
+              [attr.aria-pressed]="selected().includes(it.file)" [title]="it.label">
+        <img [src]="thumb(it.file)" [alt]="it.label" loading="lazy" />
+        <span class="cap">{{ it.label }}</span>
+        @if (selected().includes(it.file)) { <i class="tick" aria-hidden="true">&#10003;</i> }
+      </button>
+    } @empty {
+      <p class="none">{{ t('pk.none') }}</p>
+    }
+  </div>
+
+  <footer>
+    <span class="count">{{ t('pk.selected', { n: selected().length }) }}</span>
+    <button type="button" class="ghost" (click)="closed.emit()">{{ t('pk.cancel') }}</button>
+    <button type="button" class="go" (click)="add()" [disabled]="!selected().length">{{ t('pk.add', { n: selected().length || '' }) }}</button>
+  </footer>
+</section>

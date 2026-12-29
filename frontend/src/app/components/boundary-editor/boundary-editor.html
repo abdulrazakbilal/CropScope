@@ -1,0 +1,23 @@
+<div class="backdrop" (click)="closed.emit()"></div>
+<section class="dialog" role="dialog" tabindex="-1" aria-modal="true" [attr.aria-label]="t('bd.title')">
+  <header>
+    <h2>{{ t('bd.title') }}</h2>
+    <p>{{ t('bd.help') }}</p>
+  </header>
+  <div class="stage" (click)="add($event)">
+    <img [src]="src()" [alt]="t('bd.alt')" draggable="false" />
+    <svg viewBox="0 0 1 1" preserveAspectRatio="none">
+      <polygon [attr.points]="polygon()" />
+    </svg>
+    @for (p of pts(); track $index; let i = $index) {
+      <span class="pt" [style.left.%]="p[0] * 100" [style.top.%]="p[1] * 100">{{ i + 1 }}</span>
+    }
+  </div>
+  <footer>
+    <span class="count">{{ t('bd.corners', { n: pts().length }) }} @if (pts().length < 3) { <em>{{ t('bd.need') }}</em> }</span>
+    <button type="button" class="ghost" (click)="undo()" [disabled]="!pts().length">{{ t('bd.undo') }}</button>
+    <button type="button" class="ghost" (click)="clear()" [disabled]="!pts().length">{{ t('bd.clear') }}</button>
+    <button type="button" class="ghost" (click)="closed.emit()">{{ t('bd.cancel') }}</button>
+    <button type="button" class="go" (click)="save()" [disabled]="pts().length > 0 && pts().length < 3">{{ t('bd.save') }}</button>
+  </footer>
+</section>

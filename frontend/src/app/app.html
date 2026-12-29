@@ -1,0 +1,95 @@
+<header class="nav">
+  <div class="brand">
+    <svg viewBox="0 0 40 40" aria-hidden="true">
+      <rect width="40" height="40" rx="11" fill="#112a1f" stroke="#2f6a4c"/>
+      <g stroke="#5ce6a8" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 6.2">
+        <line x1="8" y1="12" x2="32" y2="12"/><line x1="8" y1="20" x2="32" y2="20"/><line x1="8" y1="28" x2="32" y2="28"/>
+      </g>
+      <rect x="15" y="16" width="12" height="9" rx="2.5" fill="none" stroke="#f2a33a" stroke-width="2" stroke-dasharray="3 2.5"/>
+    </svg>
+    <span>CropScope</span>
+  </div>
+  <div class="status" [class.ok]="serverState() === 'ok'" [class.down]="serverState() === 'down'">
+    <i></i>
+    @switch (serverState()) {
+      @case ('ok') { {{ t('app.status.ok') }} }
+      @case ('down') { {{ t('app.status.down') }} }
+      @default { {{ t('app.status.check') }} }
+    }
+  </div>
+  <div class="lang" role="group" [attr.aria-label]="t('app.lang')">
+    @for (l of langs; track l.code) {
+      <button type="button" [class.on]="i18n.lang() === l.code" [attr.aria-pressed]="i18n.lang() === l.code" [attr.lang]="l.code"
+              (click)="i18n.setLang(l.code)">{{ l.label }}</button>
+    }
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">{{ t('hero.eyebrow') }}</p>
+    <h1>{{ t('hero.t1') }} <em>{{ t('hero.t2') }}</em> {{ t('hero.t3') }}</h1>
+    <p class="lead">{{ t('hero.lead') }}</p>
+  </section>
+
+  <section class="step">
+    <div class="num">1</div>
+    <div class="body">
+      <h2>{{ t('step1.title') }}</h2>
+      <cs-upload-panel [items]="items()" [max]="max" (filesAdded)="add($event)" (removed)="remove($event)" (editBoundary)="editingId.set($event)"
+        [datasetCount]="datasets()?.gap?.count ?? 0" [datasetSource]="datasets()?.gap?.source ?? 'empty'" (openDataset)="picker.set('gap')" />
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="num">2</div>
+    <div class="body">
+      <h2>{{ t('step2.title') }} <small>{{ t('step2.opt') }}</small></h2>
+      <cs-upload-panel kind="leaf" [items]="leaves()" [max]="max" (filesAdded)="addLeaves($event)" (removed)="removeLeaf($event)"
+        [datasetCount]="datasets()?.leaf?.count ?? 0" [datasetSource]="datasets()?.leaf?.source ?? 'empty'" (openDataset)="picker.set('leaf')" />
+      @if (!leafModel().ok && serverState() === 'ok') {
+        <p class="warnbox">{{ t('leafwarn') }}</p>
+      }
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="num">3</div>
+    <div class="body">
+      <h2>{{ t('step3.title') }}</h2>
+      <div class="run">
+        <label class="name">{{ t('run.name') }} <small>{{ t('run.optional') }}</small>
+          <input type="text" maxlength="60" [placeholder]="t('run.placeholder')"
+                 [value]="fieldName()" (input)="fieldName.set($any($event.target).value)" />
+        </label>
+        <button type="button" class="go" (click)="run()" [disabled]="!canRun()">
+          @if (loading()) { <span class="spin"></span> {{ t('run.busy') }} } @else { {{ t('run.go') }} }
+        </button>
+        @if (items().length || leaves().length || result()) {
+          <button type="button" class="link" (click)="reset()" [disabled]="loading()">{{ t('run.reset') }}</button>
+        }
+      </div>
+      @if (error()) { <p class="error" role="alert">{{ error() }}</p> }
+      @if (loading()) { <p class="wait">{{ t('run.wait') }}</p> }
+    </div>
+  </section>
+
+  @if (result(); as r) {
+    <section id="results" class="results">
+      <cs-result-view [analysis]="r" />
+    </section>
+  }
+</main>
+
+@if (picker(); as k) {
+  @if (datasets(); as d) {
+    <cs-dataset-picker [kind]="k" [data]="k === 'gap' ? d.gap : d.leaf" [room]="k === 'gap' ? max - items().length : max - leaves().length"
+      (picked)="addFromDataset(k, $event)" (closed)="picker.set(null)" />
+  }
+}
+
+@if (editing(); as it) {
+  <cs-boundary-editor [src]="it.url" [initial]="it.boundary" (saved)="saveBoundary($event)" (closed)="editingId.set(null)" />
+}
+
+<footer>{{ t('footer') }}</footer>

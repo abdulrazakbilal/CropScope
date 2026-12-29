@@ -1,0 +1,154 @@
+<section class="top">
+  <div>
+    <h2>{{ t('res.title') }}</h2>
+    <p class="meta">{{ analysis().field_name || t('res.unnamed') }} &middot; {{ analysis().generated_at.replace('T', ' ') }}</p>
+  </div>
+  <a class="pdf" [href]="reportUrl()" download>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    {{ t('res.pdf') }}
+  </a>
+</section>
+
+@if (hasImages()) {
+@if (analysis().images.length > 1) {
+  <nav class="tabs" [attr.aria-label]="t('res.tabs')">
+    @for (im of analysis().images; track $index; let i = $index) {
+      <button type="button" [class.on]="i === index()" (click)="select(i)">{{ i + 1 }}. {{ im.name }}</button>
+    }
+  </nav>
+}
+
+@if (summary()) {
+  <p class="simple"><b>{{ t('res.simple') }}</b> {{ summary() }}</p>
+}
+
+<div class="grid">
+  <div class="viewer">
+    <div class="seg" role="tablist">
+      <button type="button" role="tab" [class.on]="mode() === 'gaps'" [attr.aria-selected]="mode() === 'gaps'" (click)="setMode('gaps')">{{ t('res.gapmap') }}</button>
+      <button type="button" role="tab" [class.on]="mode() === 'health'" [attr.aria-selected]="mode() === 'health'" (click)="setMode('health')">{{ t('res.healthmap') }}</button>
+    </div>
+    <div class="frame">
+      <img class="base" [src]="originalUrl()" [alt]="t('res.alt.orig')" />
+      <img class="map" [src]="overlayUrl()" [style.clip-path]="'inset(0 ' + (100 - pos()) + '% 0 0)'"
+           [alt]="mode() === 'gaps' ? t('res.alt.gaps') : t('res.alt.health')" />
+      <span class="bar" [style.left.%]="pos()"></span>
+    </div>
+    <label class="cmp">
+      <span>{{ t('res.original') }}</span>
+      <input type="range" min="0" max="100" [value]="pos()" (input)="slide($event)" [attr.aria-label]="t('res.compare')" />
+      <span>{{ t('res.map') }}</span>
+    </label>
+    @if (mode() === 'health') {
+      <div class="legend"><span>{{ t('res.dying') }}</span><i></i><span>{{ t('res.healthy') }}</span></div>
+    }
+  </div>
+
+  <div class="side">
+    <div class="cards">
+      <div class="card warn">
+        <b>{{ current().gaps.gap_pct_of_field }}%</b><span>{{ t('res.bare') }}</span>
+      </div>
+      <div class="card warn">
+        <b>{{ current().gaps.n_patches }}</b><span>{{ t('res.patches') }}</span>
+      </div>
+    </div>
+
+    <div class="card health">
+      <svg viewBox="0 0 120 120" class="ring" [class]="'ring ' + gradeClass()" role="img"
+           [attr.aria-label]="t('res.score.aria', { n: current().health.score ?? '-' })">
+        <circle cx="60" cy="60" r="52" class="track" />
+        <circle cx="60" cy="60" r="52" class="val" [attr.stroke-dasharray]="dash()" transform="rotate(-90 60 60)" />
+        <text x="60" y="58" text-anchor="middle" class="num">{{ current().health.score ?? '-' }}</text>
+        <text x="60" y="76" text-anchor="middle" class="sub">/ 100</text>
+      </svg>
+      <div class="hbody">
+        <b>{{ t('res.health', { grade: current().health.grade ? w('grade', current().health.grade!) : 'n/a' }) }}</b>
+        <div class="stack" role="img" [attr.aria-label]="t('res.share.aria')">
+          <i class="h" [style.width.%]="current().health.pct.healthy"></i>
+          <i class="s" [style.width.%]="current().health.pct.stressed"></i>
+          <i class="d" [style.width.%]="current().health.pct.dying"></i>
+        </div>
+        <ul class="key">
+          <li><i class="h"></i>{{ t('res.key.healthy', { n: current().health.pct.healthy }) }}</li>
+          <li><i class="s"></i>{{ t('res.key.stressed', { n: current().health.pct.stressed }) }}</li>
+          <li><i class="d"></i>{{ t('res.key.dying', { n: current().health.pct.dying }) }}</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tables">
+  <div class="card">
+    <h3>{{ t('tbl.gaps') }}</h3>
+    @if (current().gaps.patches.length) {
+      <table>
+        <thead><tr><th>{{ t('th.no') }}</th><th>{{ t('th.where') }}</th><th>{{ t('th.pct_field') }}</th><th>{{ t('th.priority') }}</th></tr></thead>
+        <tbody>
+          @for (p of current().gaps.patches; track p.no) {
+            <tr><td>{{ p.no }}</td><td>{{ w('loc', p.location) }}</td><td>{{ p.area_pct }}</td>
+                <td><span class="pill" [class]="'pill ' + p.priority.toLowerCase()">{{ w('prio', p.priority) }}</span></td></tr>
+          }
+        </tbody>
+      </table>
+    } @else {
+      <p class="none">{{ t('none.gaps') }}</p>
+    }
+  </div>
+  <div class="card">
+    <h3>{{ t('tbl.zones') }}</h3>
+    @if (current().health.zones.length) {
+      <table>
+        <thead><tr><th>{{ t('th.no') }}</th><th>{{ t('th.zone') }}</th><th>{{ t('th.where') }}</th><th>{{ t('th.pct_crop') }}</th></tr></thead>
+        <tbody>
+          @for (z of current().health.zones; track z.no) {
+            <tr><td>{{ z.no }}</td><td><span class="pill" [class]="'pill ' + (z.class === 'dying' ? 'high' : 'medium')">{{ w('cls', z.class) }}</span></td>
+                <td>{{ w('loc', z.location) }}</td><td>{{ z.area_pct }}</td></tr>
+          }
+        </tbody>
+      </table>
+    } @else {
+      <p class="none">{{ t('none.zones') }}</p>
+    }
+  </div>
+</div>
+
+}
+
+@if (analysis().leaves.length) {
+  <section class="leaves">
+    <h2>{{ t('leaf.title') }}</h2>
+    <div class="lgrid">
+      @for (l of analysis().leaves; track $index) {
+        <article class="lcard" [class]="'lcard ' + l.status">
+          <img [src]="thumb(l.thumb_url)" [alt]="t('leaf.alt', { name: l.name })" />
+          <div class="lbody">
+            <span class="badge" [class]="'badge ' + l.status">
+              {{ t('badge.' + l.status) }}
+            </span>
+            <h3>{{ leafText(l).diagnosis }}</h3>
+            <div class="conf"><i [style.width.%]="l.confidence"></i></div>
+            <p class="small">{{ t('leaf.conf', { n: l.confidence }) }}
+              @if (l.damage_pct !== null && (l.status === 'diseased' || l.status === 'uncertain')) { &middot; {{ t('leaf.damage', { n: l.damage_pct, sev: leafText(l).severity ?? '' }) }} }</p>
+            <p class="small dim">{{ t('leaf.also') }} @for (n of leafText(l).top3.slice(1); track $index; let k = $index) {{{ n }} {{ l.top3[k + 1].pct }}%@if (!$last) {, }}</p>
+            @if (leafText(l).advice; as a) {
+              <details>
+                <summary>{{ t('leaf.todo', { name: a.name }) }}</summary>
+                <p class="small">{{ a.description }}</p>
+                <b class="small">{{ t('leaf.treat') }}</b>
+                <ul>@for (t of a.treatment; track $index) {<li>{{ t }}</li>}</ul>
+                <b class="small">{{ t('leaf.prev') }}</b>
+                <ul>@for (t of a.prevention; track $index) {<li>{{ t }}</li>}</ul>
+              </details>
+            } @else if (l.status === 'invalid' || l.status === 'uncertain') {
+              <p class="small dim">{{ t('leaf.retake') }}</p>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  </section>
+}
+
+<p class="note">{{ t('note') }}</p>
